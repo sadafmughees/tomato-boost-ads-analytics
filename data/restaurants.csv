@@ -1,0 +1,1081 @@
+restaurant_id,name,city,cuisine,rating,avg_item_price,onboarded_at
+RBEN000,Ben South Indian Kitchen 0,Bengaluru,South Indian,3.5,235,2024-12-31
+RBEN001,Ben Pizza Kitchen 1,Bengaluru,Pizza,4.2,432,2026-01-25
+RBEN002,Ben Biryani Kitchen 2,Bengaluru,Biryani,4.1,445,2024-08-28
+RBEN003,Ben North Indian Kitchen 3,Bengaluru,North Indian,4.0,306,2025-03-18
+RBEN004,Ben South Indian Kitchen 4,Bengaluru,South Indian,3.6,255,2024-04-02
+RBEN005,Ben Street Food Kitchen 5,Bengaluru,Street Food,3.7,208,2024-09-23
+RBEN006,Ben Pizza Kitchen 6,Bengaluru,Pizza,4.1,532,2024-04-16
+RBEN007,Ben Desserts Kitchen 7,Bengaluru,Desserts,3.5,243,2024-04-06
+RBEN008,Ben Chinese Kitchen 8,Bengaluru,Chinese,4.3,339,2025-09-19
+RBEN009,Ben North Indian Kitchen 9,Bengaluru,North Indian,3.5,363,2024-07-26
+RBEN010,Ben Pizza Kitchen 10,Bengaluru,Pizza,3.8,483,2024-06-20
+RBEN011,Ben Chinese Kitchen 11,Bengaluru,Chinese,4.1,338,2024-04-08
+RBEN012,Ben Chinese Kitchen 12,Bengaluru,Chinese,3.9,375,2025-09-23
+RBEN013,Ben Biryani Kitchen 13,Bengaluru,Biryani,3.9,340,2024-01-21
+RBEN014,Ben North Indian Kitchen 14,Bengaluru,North Indian,4.3,371,2024-07-04
+RBEN015,Ben Healthy Kitchen 15,Bengaluru,Healthy,4.3,444,2024-05-18
+RBEN016,Ben Chinese Kitchen 16,Bengaluru,Chinese,4.0,293,2024-02-01
+RBEN017,Ben North Indian Kitchen 17,Bengaluru,North Indian,4.0,304,2023-12-14
+RBEN018,Ben Biryani Kitchen 18,Bengaluru,Biryani,3.9,413,2024-12-04
+RBEN019,Ben Desserts Kitchen 19,Bengaluru,Desserts,3.9,186,2024-03-26
+RBEN020,Ben Biryani Kitchen 20,Bengaluru,Biryani,3.8,385,2023-12-02
+RBEN021,Ben Healthy Kitchen 21,Bengaluru,Healthy,4.0,408,2025-11-26
+RBEN022,Ben Street Food Kitchen 22,Bengaluru,Street Food,4.0,197,2023-10-27
+RBEN023,Ben North Indian Kitchen 23,Bengaluru,North Indian,4.2,292,2025-08-08
+RBEN024,Ben Desserts Kitchen 24,Bengaluru,Desserts,3.8,196,2024-06-22
+RBEN025,Ben Street Food Kitchen 25,Bengaluru,Street Food,3.6,211,2024-12-13
+RBEN026,Ben Street Food Kitchen 26,Bengaluru,Street Food,3.6,208,2024-08-31
+RBEN027,Ben Desserts Kitchen 27,Bengaluru,Desserts,3.9,178,2024-01-24
+RBEN028,Ben South Indian Kitchen 28,Bengaluru,South Indian,4.2,240,2025-05-07
+RBEN029,Ben Healthy Kitchen 29,Bengaluru,Healthy,4.0,409,2024-01-09
+RBEN030,Ben Desserts Kitchen 30,Bengaluru,Desserts,4.3,226,2024-05-25
+RBEN031,Ben Street Food Kitchen 31,Bengaluru,Street Food,3.9,189,2024-04-03
+RBEN032,Ben Chinese Kitchen 32,Bengaluru,Chinese,3.7,311,2025-05-11
+RBEN033,Ben Healthy Kitchen 33,Bengaluru,Healthy,4.4,437,2025-07-20
+RBEN034,Ben South Indian Kitchen 34,Bengaluru,South Indian,4.0,248,2025-07-31
+RBEN035,Ben Pizza Kitchen 35,Bengaluru,Pizza,3.8,432,2024-01-19
+RBEN036,Ben Desserts Kitchen 36,Bengaluru,Desserts,3.5,236,2024-04-12
+RBEN037,Ben Healthy Kitchen 37,Bengaluru,Healthy,3.9,381,2025-12-05
+RBEN038,Ben Biryani Kitchen 38,Bengaluru,Biryani,4.1,410,2024-11-18
+RBEN039,Ben Chinese Kitchen 39,Bengaluru,Chinese,4.1,350,2025-03-13
+RBEN040,Ben Biryani Kitchen 40,Bengaluru,Biryani,4.1,417,2025-05-19
+RBEN041,Ben South Indian Kitchen 41,Bengaluru,South Indian,4.1,257,2024-03-08
+RBEN042,Ben Chinese Kitchen 42,Bengaluru,Chinese,3.9,278,2025-07-26
+RBEN043,Ben Pizza Kitchen 43,Bengaluru,Pizza,3.9,403,2024-10-05
+RBEN044,Ben Desserts Kitchen 44,Bengaluru,Desserts,4.2,202,2025-08-17
+RBEN045,Ben Street Food Kitchen 45,Bengaluru,Street Food,4.3,147,2025-12-31
+RBEN046,Ben South Indian Kitchen 46,Bengaluru,South Indian,3.7,282,2025-06-25
+RBEN047,Ben Desserts Kitchen 47,Bengaluru,Desserts,4.0,245,2024-10-18
+RBEN048,Ben Street Food Kitchen 48,Bengaluru,Street Food,4.3,213,2025-07-07
+RBEN049,Ben Street Food Kitchen 49,Bengaluru,Street Food,3.5,193,2025-12-21
+RBEN050,Ben Pizza Kitchen 50,Bengaluru,Pizza,3.2,364,2024-06-19
+RBEN051,Ben Biryani Kitchen 51,Bengaluru,Biryani,4.0,495,2025-09-05
+RBEN052,Ben South Indian Kitchen 52,Bengaluru,South Indian,4.4,235,2023-12-23
+RBEN053,Ben Biryani Kitchen 53,Bengaluru,Biryani,4.4,369,2023-11-15
+RBEN054,Ben Healthy Kitchen 54,Bengaluru,Healthy,3.8,418,2025-10-15
+RBEN055,Ben North Indian Kitchen 55,Bengaluru,North Indian,3.4,408,2024-08-26
+RBEN056,Ben North Indian Kitchen 56,Bengaluru,North Indian,4.2,385,2025-02-27
+RBEN057,Ben North Indian Kitchen 57,Bengaluru,North Indian,3.4,322,2026-01-08
+RBEN058,Ben Desserts Kitchen 58,Bengaluru,Desserts,4.0,176,2025-12-01
+RBEN059,Ben Chinese Kitchen 59,Bengaluru,Chinese,3.7,272,2025-10-24
+RBEN060,Ben Chinese Kitchen 60,Bengaluru,Chinese,3.9,327,2023-11-04
+RBEN061,Ben Chinese Kitchen 61,Bengaluru,Chinese,3.7,272,2025-09-06
+RBEN062,Ben Biryani Kitchen 62,Bengaluru,Biryani,3.6,483,2024-04-29
+RBEN063,Ben Pizza Kitchen 63,Bengaluru,Pizza,3.3,510,2025-01-27
+RBEN064,Ben Biryani Kitchen 64,Bengaluru,Biryani,4.3,352,2023-12-08
+RBEN065,Ben Pizza Kitchen 65,Bengaluru,Pizza,3.8,364,2025-05-17
+RBEN066,Ben Biryani Kitchen 66,Bengaluru,Biryani,4.1,411,2024-10-15
+RBEN067,Ben Pizza Kitchen 67,Bengaluru,Pizza,3.8,386,2023-12-29
+RBEN068,Ben South Indian Kitchen 68,Bengaluru,South Indian,4.3,291,2024-06-16
+RBEN069,Ben South Indian Kitchen 69,Bengaluru,South Indian,3.9,272,2024-03-19
+RBEN070,Ben Pizza Kitchen 70,Bengaluru,Pizza,4.1,536,2024-07-10
+RBEN071,Ben Biryani Kitchen 71,Bengaluru,Biryani,3.9,413,2025-09-04
+RBEN072,Ben Desserts Kitchen 72,Bengaluru,Desserts,3.7,230,2024-03-20
+RBEN073,Ben Chinese Kitchen 73,Bengaluru,Chinese,3.9,364,2025-04-03
+RBEN074,Ben Biryani Kitchen 74,Bengaluru,Biryani,3.8,471,2025-09-27
+RBEN075,Ben Healthy Kitchen 75,Bengaluru,Healthy,4.0,379,2024-05-08
+RBEN076,Ben North Indian Kitchen 76,Bengaluru,North Indian,3.7,304,2025-12-05
+RBEN077,Ben Healthy Kitchen 77,Bengaluru,Healthy,4.6,333,2024-03-27
+RBEN078,Ben South Indian Kitchen 78,Bengaluru,South Indian,3.4,248,2024-02-03
+RBEN079,Ben Desserts Kitchen 79,Bengaluru,Desserts,4.3,263,2024-03-13
+RBEN080,Ben Chinese Kitchen 80,Bengaluru,Chinese,3.7,369,2024-11-27
+RBEN081,Ben North Indian Kitchen 81,Bengaluru,North Indian,3.8,413,2025-03-25
+RBEN082,Ben Desserts Kitchen 82,Bengaluru,Desserts,3.9,262,2025-03-26
+RBEN083,Ben Biryani Kitchen 83,Bengaluru,Biryani,4.1,424,2025-03-02
+RBEN084,Ben Pizza Kitchen 84,Bengaluru,Pizza,4.2,403,2025-07-19
+RBEN085,Ben Biryani Kitchen 85,Bengaluru,Biryani,4.3,454,2024-09-30
+RBEN086,Ben Biryani Kitchen 86,Bengaluru,Biryani,4.5,456,2025-09-09
+RBEN087,Ben Desserts Kitchen 87,Bengaluru,Desserts,4.3,181,2026-01-27
+RBEN088,Ben Pizza Kitchen 88,Bengaluru,Pizza,3.9,445,2024-09-17
+RBEN089,Ben Street Food Kitchen 89,Bengaluru,Street Food,3.6,209,2024-03-12
+RBEN090,Ben Healthy Kitchen 90,Bengaluru,Healthy,3.8,442,2025-10-12
+RBEN091,Ben South Indian Kitchen 91,Bengaluru,South Indian,4.1,221,2025-11-25
+RBEN092,Ben Pizza Kitchen 92,Bengaluru,Pizza,4.3,417,2025-04-06
+RBEN093,Ben Biryani Kitchen 93,Bengaluru,Biryani,3.8,424,2025-04-26
+RBEN094,Ben South Indian Kitchen 94,Bengaluru,South Indian,4.3,241,2024-11-03
+RBEN095,Ben North Indian Kitchen 95,Bengaluru,North Indian,3.1,309,2024-09-20
+RBEN096,Ben Pizza Kitchen 96,Bengaluru,Pizza,3.8,431,2025-12-12
+RBEN097,Ben Pizza Kitchen 97,Bengaluru,Pizza,4.4,516,2024-08-17
+RBEN098,Ben Desserts Kitchen 98,Bengaluru,Desserts,4.4,190,2025-06-26
+RBEN099,Ben South Indian Kitchen 99,Bengaluru,South Indian,4.1,207,2024-05-03
+RBEN100,Ben North Indian Kitchen 100,Bengaluru,North Indian,4.0,390,2024-04-24
+RBEN101,Ben Street Food Kitchen 101,Bengaluru,Street Food,3.7,173,2025-07-09
+RBEN102,Ben Street Food Kitchen 102,Bengaluru,Street Food,4.3,193,2025-10-11
+RBEN103,Ben Chinese Kitchen 103,Bengaluru,Chinese,3.6,358,2025-12-05
+RBEN104,Ben Pizza Kitchen 104,Bengaluru,Pizza,3.4,369,2024-03-22
+RBEN105,Ben Chinese Kitchen 105,Bengaluru,Chinese,3.9,385,2024-04-18
+RBEN106,Ben South Indian Kitchen 106,Bengaluru,South Indian,3.6,215,2025-01-28
+RBEN107,Ben Healthy Kitchen 107,Bengaluru,Healthy,3.8,372,2025-08-30
+RBEN108,Ben Desserts Kitchen 108,Bengaluru,Desserts,3.6,208,2024-06-21
+RBEN109,Ben Pizza Kitchen 109,Bengaluru,Pizza,4.7,454,2026-01-13
+RBEN110,Ben Street Food Kitchen 110,Bengaluru,Street Food,4.3,203,2024-06-22
+RBEN111,Ben Pizza Kitchen 111,Bengaluru,Pizza,3.8,452,2025-07-02
+RBEN112,Ben Street Food Kitchen 112,Bengaluru,Street Food,4.1,157,2025-07-24
+RBEN113,Ben Healthy Kitchen 113,Bengaluru,Healthy,4.4,390,2025-11-24
+RBEN114,Ben North Indian Kitchen 114,Bengaluru,North Indian,3.6,402,2025-01-16
+RBEN115,Ben Street Food Kitchen 115,Bengaluru,Street Food,3.8,206,2024-02-14
+RBEN116,Ben North Indian Kitchen 116,Bengaluru,North Indian,4.0,356,2025-06-02
+RBEN117,Ben North Indian Kitchen 117,Bengaluru,North Indian,4.0,354,2024-11-21
+RBEN118,Ben Healthy Kitchen 118,Bengaluru,Healthy,3.9,319,2026-01-14
+RBEN119,Ben Healthy Kitchen 119,Bengaluru,Healthy,3.6,404,2025-02-26
+RHYD000,Hyd Desserts Kitchen 0,Hyderabad,Desserts,4.0,200,2025-06-18
+RHYD001,Hyd Healthy Kitchen 1,Hyderabad,Healthy,3.8,341,2024-06-12
+RHYD002,Hyd North Indian Kitchen 2,Hyderabad,North Indian,3.9,379,2025-05-27
+RHYD003,Hyd North Indian Kitchen 3,Hyderabad,North Indian,4.2,378,2024-08-28
+RHYD004,Hyd Chinese Kitchen 4,Hyderabad,Chinese,4.6,347,2024-01-09
+RHYD005,Hyd Desserts Kitchen 5,Hyderabad,Desserts,3.4,195,2025-12-13
+RHYD006,Hyd Desserts Kitchen 6,Hyderabad,Desserts,4.0,215,2025-05-06
+RHYD007,Hyd Desserts Kitchen 7,Hyderabad,Desserts,3.9,237,2024-07-04
+RHYD008,Hyd Healthy Kitchen 8,Hyderabad,Healthy,4.2,333,2024-10-12
+RHYD009,Hyd Biryani Kitchen 9,Hyderabad,Biryani,3.9,503,2024-12-21
+RHYD010,Hyd Chinese Kitchen 10,Hyderabad,Chinese,4.4,374,2026-01-11
+RHYD011,Hyd Healthy Kitchen 11,Hyderabad,Healthy,3.9,374,2025-10-19
+RHYD012,Hyd Chinese Kitchen 12,Hyderabad,Chinese,3.9,354,2023-11-12
+RHYD013,Hyd Healthy Kitchen 13,Hyderabad,Healthy,4.1,444,2024-02-02
+RHYD014,Hyd Biryani Kitchen 14,Hyderabad,Biryani,3.8,340,2024-10-16
+RHYD015,Hyd Street Food Kitchen 15,Hyderabad,Street Food,4.5,171,2025-09-24
+RHYD016,Hyd Healthy Kitchen 16,Hyderabad,Healthy,4.4,370,2024-11-16
+RHYD017,Hyd Biryani Kitchen 17,Hyderabad,Biryani,4.8,386,2025-09-04
+RHYD018,Hyd South Indian Kitchen 18,Hyderabad,South Indian,4.4,267,2025-06-12
+RHYD019,Hyd South Indian Kitchen 19,Hyderabad,South Indian,3.1,256,2026-01-01
+RHYD020,Hyd Street Food Kitchen 20,Hyderabad,Street Food,4.3,158,2024-07-12
+RHYD021,Hyd Biryani Kitchen 21,Hyderabad,Biryani,3.7,427,2025-04-06
+RHYD022,Hyd Street Food Kitchen 22,Hyderabad,Street Food,3.6,204,2025-07-10
+RHYD023,Hyd North Indian Kitchen 23,Hyderabad,North Indian,4.2,357,2026-01-26
+RHYD024,Hyd Pizza Kitchen 24,Hyderabad,Pizza,3.9,373,2024-02-10
+RHYD025,Hyd South Indian Kitchen 25,Hyderabad,South Indian,4.0,225,2024-04-02
+RHYD026,Hyd Healthy Kitchen 26,Hyderabad,Healthy,3.8,442,2024-12-10
+RHYD027,Hyd South Indian Kitchen 27,Hyderabad,South Indian,4.5,299,2024-09-26
+RHYD028,Hyd Street Food Kitchen 28,Hyderabad,Street Food,3.7,174,2024-08-27
+RHYD029,Hyd Pizza Kitchen 29,Hyderabad,Pizza,3.9,412,2024-04-11
+RHYD030,Hyd Desserts Kitchen 30,Hyderabad,Desserts,4.0,229,2024-01-08
+RHYD031,Hyd Desserts Kitchen 31,Hyderabad,Desserts,4.1,231,2025-05-29
+RHYD032,Hyd Desserts Kitchen 32,Hyderabad,Desserts,4.2,248,2024-04-05
+RHYD033,Hyd Healthy Kitchen 33,Hyderabad,Healthy,3.8,344,2025-09-10
+RHYD034,Hyd Healthy Kitchen 34,Hyderabad,Healthy,3.9,440,2026-01-04
+RHYD035,Hyd Chinese Kitchen 35,Hyderabad,Chinese,3.8,297,2024-03-25
+RHYD036,Hyd South Indian Kitchen 36,Hyderabad,South Indian,4.0,267,2025-11-12
+RHYD037,Hyd Chinese Kitchen 37,Hyderabad,Chinese,3.3,321,2026-01-27
+RHYD038,Hyd Desserts Kitchen 38,Hyderabad,Desserts,4.3,210,2025-04-08
+RHYD039,Hyd Street Food Kitchen 39,Hyderabad,Street Food,4.0,177,2024-04-16
+RHYD040,Hyd Healthy Kitchen 40,Hyderabad,Healthy,3.8,344,2025-01-26
+RHYD041,Hyd Street Food Kitchen 41,Hyderabad,Street Food,3.6,160,2025-05-03
+RHYD042,Hyd Desserts Kitchen 42,Hyderabad,Desserts,4.1,248,2025-12-07
+RHYD043,Hyd Desserts Kitchen 43,Hyderabad,Desserts,4.7,232,2024-11-10
+RHYD044,Hyd Desserts Kitchen 44,Hyderabad,Desserts,4.0,185,2025-10-21
+RHYD045,Hyd Healthy Kitchen 45,Hyderabad,Healthy,4.1,348,2023-12-17
+RHYD046,Hyd Chinese Kitchen 46,Hyderabad,Chinese,3.7,329,2023-11-05
+RHYD047,Hyd Biryani Kitchen 47,Hyderabad,Biryani,3.9,343,2024-11-25
+RHYD048,Hyd Chinese Kitchen 48,Hyderabad,Chinese,3.7,321,2025-05-27
+RHYD049,Hyd North Indian Kitchen 49,Hyderabad,North Indian,4.7,305,2023-10-29
+RHYD050,Hyd North Indian Kitchen 50,Hyderabad,North Indian,3.6,346,2024-07-12
+RHYD051,Hyd Chinese Kitchen 51,Hyderabad,Chinese,4.2,323,2025-01-19
+RHYD052,Hyd Biryani Kitchen 52,Hyderabad,Biryani,4.2,395,2026-01-09
+RHYD053,Hyd North Indian Kitchen 53,Hyderabad,North Indian,4.0,371,2025-04-26
+RHYD054,Hyd Chinese Kitchen 54,Hyderabad,Chinese,3.9,388,2025-11-03
+RHYD055,Hyd Healthy Kitchen 55,Hyderabad,Healthy,4.6,333,2024-12-02
+RHYD056,Hyd Chinese Kitchen 56,Hyderabad,Chinese,4.3,353,2025-10-25
+RHYD057,Hyd Healthy Kitchen 57,Hyderabad,Healthy,3.7,420,2025-10-31
+RHYD058,Hyd Biryani Kitchen 58,Hyderabad,Biryani,3.7,453,2025-07-03
+RHYD059,Hyd Biryani Kitchen 59,Hyderabad,Biryani,4.1,503,2024-11-15
+RHYD060,Hyd Healthy Kitchen 60,Hyderabad,Healthy,4.1,353,2024-10-10
+RHYD061,Hyd Desserts Kitchen 61,Hyderabad,Desserts,4.1,253,2024-09-29
+RHYD062,Hyd Healthy Kitchen 62,Hyderabad,Healthy,4.1,324,2023-10-22
+RHYD063,Hyd Chinese Kitchen 63,Hyderabad,Chinese,3.7,321,2024-05-12
+RHYD064,Hyd Pizza Kitchen 64,Hyderabad,Pizza,3.5,515,2025-04-25
+RHYD065,Hyd North Indian Kitchen 65,Hyderabad,North Indian,3.5,363,2024-09-25
+RHYD066,Hyd Street Food Kitchen 66,Hyderabad,Street Food,4.2,209,2025-12-10
+RHYD067,Hyd Desserts Kitchen 67,Hyderabad,Desserts,4.8,188,2024-10-31
+RHYD068,Hyd South Indian Kitchen 68,Hyderabad,South Indian,4.0,210,2026-01-22
+RHYD069,Hyd Chinese Kitchen 69,Hyderabad,Chinese,4.5,367,2025-04-14
+RHYD070,Hyd Biryani Kitchen 70,Hyderabad,Biryani,4.3,397,2024-05-19
+RHYD071,Hyd Chinese Kitchen 71,Hyderabad,Chinese,3.9,390,2024-03-01
+RHYD072,Hyd North Indian Kitchen 72,Hyderabad,North Indian,4.4,410,2025-05-10
+RHYD073,Hyd Desserts Kitchen 73,Hyderabad,Desserts,4.0,218,2025-08-28
+RHYD074,Hyd Desserts Kitchen 74,Hyderabad,Desserts,4.2,206,2025-09-14
+RHYD075,Hyd Biryani Kitchen 75,Hyderabad,Biryani,4.3,390,2025-10-31
+RHYD076,Hyd Desserts Kitchen 76,Hyderabad,Desserts,4.0,257,2025-09-17
+RHYD077,Hyd Desserts Kitchen 77,Hyderabad,Desserts,4.1,232,2025-05-01
+RHYD078,Hyd Chinese Kitchen 78,Hyderabad,Chinese,4.3,321,2025-05-22
+RHYD079,Hyd Pizza Kitchen 79,Hyderabad,Pizza,4.0,415,2025-01-11
+RHYD080,Hyd Biryani Kitchen 80,Hyderabad,Biryani,3.8,411,2024-10-10
+RHYD081,Hyd North Indian Kitchen 81,Hyderabad,North Indian,4.0,308,2024-09-10
+RHYD082,Hyd Desserts Kitchen 82,Hyderabad,Desserts,3.9,204,2023-11-17
+RHYD083,Hyd Pizza Kitchen 83,Hyderabad,Pizza,3.7,538,2024-10-23
+RHYD084,Hyd Chinese Kitchen 84,Hyderabad,Chinese,3.6,378,2025-06-13
+RHYD085,Hyd Chinese Kitchen 85,Hyderabad,Chinese,4.0,297,2024-02-03
+RHYD086,Hyd South Indian Kitchen 86,Hyderabad,South Indian,3.9,276,2024-11-06
+RHYD087,Hyd South Indian Kitchen 87,Hyderabad,South Indian,3.9,232,2024-10-11
+RHYD088,Hyd South Indian Kitchen 88,Hyderabad,South Indian,3.6,210,2025-05-15
+RHYD089,Hyd North Indian Kitchen 89,Hyderabad,North Indian,3.7,291,2026-01-05
+RHYD090,Hyd Chinese Kitchen 90,Hyderabad,Chinese,3.5,370,2025-06-25
+RHYD091,Hyd North Indian Kitchen 91,Hyderabad,North Indian,3.9,366,2024-10-12
+RHYD092,Hyd Desserts Kitchen 92,Hyderabad,Desserts,4.0,215,2025-11-07
+RHYD093,Hyd Desserts Kitchen 93,Hyderabad,Desserts,3.7,228,2025-10-29
+RHYD094,Hyd Street Food Kitchen 94,Hyderabad,Street Food,3.9,157,2023-10-30
+RHYD095,Hyd Healthy Kitchen 95,Hyderabad,Healthy,3.8,387,2024-06-10
+RHYD096,Hyd Desserts Kitchen 96,Hyderabad,Desserts,3.5,203,2023-10-29
+RHYD097,Hyd South Indian Kitchen 97,Hyderabad,South Indian,3.9,282,2024-02-18
+RHYD098,Hyd South Indian Kitchen 98,Hyderabad,South Indian,4.3,204,2024-01-03
+RHYD099,Hyd North Indian Kitchen 99,Hyderabad,North Indian,4.5,396,2025-07-14
+RHYD100,Hyd Street Food Kitchen 100,Hyderabad,Street Food,4.7,188,2024-12-02
+RHYD101,Hyd Desserts Kitchen 101,Hyderabad,Desserts,3.8,227,2024-10-16
+RHYD102,Hyd Biryani Kitchen 102,Hyderabad,Biryani,4.2,368,2024-11-12
+RHYD103,Hyd Desserts Kitchen 103,Hyderabad,Desserts,3.9,246,2024-11-24
+RHYD104,Hyd Pizza Kitchen 104,Hyderabad,Pizza,4.2,488,2024-09-06
+RHYD105,Hyd Pizza Kitchen 105,Hyderabad,Pizza,3.6,364,2024-10-29
+RHYD106,Hyd Chinese Kitchen 106,Hyderabad,Chinese,4.3,315,2024-11-11
+RHYD107,Hyd Desserts Kitchen 107,Hyderabad,Desserts,3.9,227,2024-06-05
+RHYD108,Hyd Street Food Kitchen 108,Hyderabad,Street Food,3.8,184,2024-11-02
+RHYD109,Hyd Desserts Kitchen 109,Hyderabad,Desserts,4.3,195,2025-11-13
+RHYD110,Hyd Biryani Kitchen 110,Hyderabad,Biryani,3.7,446,2023-10-29
+RHYD111,Hyd Desserts Kitchen 111,Hyderabad,Desserts,4.2,229,2024-07-10
+RHYD112,Hyd Street Food Kitchen 112,Hyderabad,Street Food,4.0,150,2025-08-08
+RHYD113,Hyd Chinese Kitchen 113,Hyderabad,Chinese,4.2,390,2024-03-08
+RHYD114,Hyd North Indian Kitchen 114,Hyderabad,North Indian,3.8,305,2024-03-07
+RHYD115,Hyd Chinese Kitchen 115,Hyderabad,Chinese,4.4,382,2025-04-04
+RHYD116,Hyd Chinese Kitchen 116,Hyderabad,Chinese,4.2,371,2025-07-31
+RHYD117,Hyd Street Food Kitchen 117,Hyderabad,Street Food,3.7,178,2025-09-28
+RHYD118,Hyd South Indian Kitchen 118,Hyderabad,South Indian,3.9,248,2025-02-22
+RHYD119,Hyd Chinese Kitchen 119,Hyderabad,Chinese,4.4,391,2025-12-07
+RPUN000,Pun Desserts Kitchen 0,Pune,Desserts,4.5,257,2024-01-10
+RPUN001,Pun Pizza Kitchen 1,Pune,Pizza,4.3,471,2024-02-27
+RPUN002,Pun Healthy Kitchen 2,Pune,Healthy,4.2,410,2024-03-27
+RPUN003,Pun Biryani Kitchen 3,Pune,Biryani,4.6,401,2024-07-24
+RPUN004,Pun South Indian Kitchen 4,Pune,South Indian,3.3,261,2025-06-17
+RPUN005,Pun North Indian Kitchen 5,Pune,North Indian,4.3,366,2024-06-07
+RPUN006,Pun Street Food Kitchen 6,Pune,Street Food,3.8,147,2024-06-07
+RPUN007,Pun Street Food Kitchen 7,Pune,Street Food,4.3,159,2024-05-23
+RPUN008,Pun Chinese Kitchen 8,Pune,Chinese,3.7,395,2025-03-06
+RPUN009,Pun Biryani Kitchen 9,Pune,Biryani,3.6,479,2024-10-02
+RPUN010,Pun South Indian Kitchen 10,Pune,South Indian,4.2,257,2024-05-05
+RPUN011,Pun Desserts Kitchen 11,Pune,Desserts,4.0,194,2024-09-02
+RPUN012,Pun North Indian Kitchen 12,Pune,North Indian,3.5,352,2025-11-03
+RPUN013,Pun South Indian Kitchen 13,Pune,South Indian,4.0,289,2025-09-02
+RPUN014,Pun Pizza Kitchen 14,Pune,Pizza,3.9,538,2025-09-06
+RPUN015,Pun North Indian Kitchen 15,Pune,North Indian,4.2,362,2024-12-12
+RPUN016,Pun Healthy Kitchen 16,Pune,Healthy,3.8,454,2025-06-07
+RPUN017,Pun Healthy Kitchen 17,Pune,Healthy,4.4,462,2024-06-25
+RPUN018,Pun North Indian Kitchen 18,Pune,North Indian,4.0,331,2024-11-07
+RPUN019,Pun North Indian Kitchen 19,Pune,North Indian,3.9,380,2025-06-28
+RPUN020,Pun Desserts Kitchen 20,Pune,Desserts,3.4,252,2025-10-16
+RPUN021,Pun Healthy Kitchen 21,Pune,Healthy,3.9,361,2025-07-03
+RPUN022,Pun Desserts Kitchen 22,Pune,Desserts,3.9,250,2024-09-04
+RPUN023,Pun Healthy Kitchen 23,Pune,Healthy,3.8,441,2026-01-26
+RPUN024,Pun Biryani Kitchen 24,Pune,Biryani,4.3,485,2024-05-26
+RPUN025,Pun South Indian Kitchen 25,Pune,South Indian,3.3,283,2024-05-04
+RPUN026,Pun Chinese Kitchen 26,Pune,Chinese,3.3,278,2024-06-26
+RPUN027,Pun North Indian Kitchen 27,Pune,North Indian,3.9,372,2023-12-25
+RPUN028,Pun South Indian Kitchen 28,Pune,South Indian,3.9,270,2024-11-19
+RPUN029,Pun Pizza Kitchen 29,Pune,Pizza,3.7,420,2025-04-21
+RPUN030,Pun Chinese Kitchen 30,Pune,Chinese,3.8,294,2023-11-29
+RPUN031,Pun North Indian Kitchen 31,Pune,North Indian,4.4,310,2023-10-30
+RPUN032,Pun North Indian Kitchen 32,Pune,North Indian,3.9,334,2024-02-22
+RPUN033,Pun North Indian Kitchen 33,Pune,North Indian,4.3,293,2024-07-29
+RPUN034,Pun Biryani Kitchen 34,Pune,Biryani,3.4,412,2023-12-10
+RPUN035,Pun Desserts Kitchen 35,Pune,Desserts,4.7,239,2024-09-21
+RPUN036,Pun South Indian Kitchen 36,Pune,South Indian,3.6,264,2024-01-23
+RPUN037,Pun North Indian Kitchen 37,Pune,North Indian,3.6,428,2024-07-19
+RPUN038,Pun Street Food Kitchen 38,Pune,Street Food,3.7,152,2025-02-16
+RPUN039,Pun Healthy Kitchen 39,Pune,Healthy,3.6,436,2025-01-15
+RPUN040,Pun Pizza Kitchen 40,Pune,Pizza,3.7,429,2025-01-19
+RPUN041,Pun Pizza Kitchen 41,Pune,Pizza,4.3,403,2024-01-28
+RPUN042,Pun Street Food Kitchen 42,Pune,Street Food,3.8,209,2024-03-08
+RPUN043,Pun Biryani Kitchen 43,Pune,Biryani,3.6,502,2026-02-04
+RPUN044,Pun Street Food Kitchen 44,Pune,Street Food,4.2,154,2024-02-22
+RPUN045,Pun Pizza Kitchen 45,Pune,Pizza,4.0,393,2025-11-10
+RPUN046,Pun Chinese Kitchen 46,Pune,Chinese,3.4,330,2024-01-14
+RPUN047,Pun Healthy Kitchen 47,Pune,Healthy,3.9,337,2025-02-26
+RPUN048,Pun Biryani Kitchen 48,Pune,Biryani,4.0,471,2023-10-31
+RPUN049,Pun North Indian Kitchen 49,Pune,North Indian,3.2,309,2025-05-30
+RPUN050,Pun Street Food Kitchen 50,Pune,Street Food,3.9,161,2024-05-17
+RPUN051,Pun North Indian Kitchen 51,Pune,North Indian,4.3,313,2025-04-11
+RPUN052,Pun South Indian Kitchen 52,Pune,South Indian,4.1,284,2024-07-21
+RPUN053,Pun Biryani Kitchen 53,Pune,Biryani,4.2,371,2024-10-01
+RPUN054,Pun Pizza Kitchen 54,Pune,Pizza,4.0,528,2025-01-16
+RPUN055,Pun South Indian Kitchen 55,Pune,South Indian,3.9,286,2024-07-20
+RPUN056,Pun Biryani Kitchen 56,Pune,Biryani,4.0,454,2025-01-24
+RPUN057,Pun Street Food Kitchen 57,Pune,Street Food,3.7,170,2024-11-29
+RPUN058,Pun Pizza Kitchen 58,Pune,Pizza,4.3,459,2024-12-15
+RPUN059,Pun Pizza Kitchen 59,Pune,Pizza,3.4,495,2025-07-07
+RPUN060,Pun South Indian Kitchen 60,Pune,South Indian,4.1,250,2024-04-16
+RPUN061,Pun Pizza Kitchen 61,Pune,Pizza,4.4,436,2024-04-06
+RPUN062,Pun South Indian Kitchen 62,Pune,South Indian,4.1,228,2025-08-11
+RPUN063,Pun Healthy Kitchen 63,Pune,Healthy,4.4,366,2025-05-11
+RPUN064,Pun Healthy Kitchen 64,Pune,Healthy,3.9,411,2024-10-06
+RPUN065,Pun Street Food Kitchen 65,Pune,Street Food,4.5,153,2025-02-20
+RPUN066,Pun Pizza Kitchen 66,Pune,Pizza,3.7,416,2025-01-06
+RPUN067,Pun Biryani Kitchen 67,Pune,Biryani,4.3,355,2024-01-08
+RPUN068,Pun Chinese Kitchen 68,Pune,Chinese,4.1,381,2024-01-01
+RPUN069,Pun Desserts Kitchen 69,Pune,Desserts,3.6,189,2025-01-27
+RPUN070,Pun North Indian Kitchen 70,Pune,North Indian,4.6,372,2025-01-17
+RPUN071,Pun Chinese Kitchen 71,Pune,Chinese,3.9,358,2025-03-11
+RPUN072,Pun North Indian Kitchen 72,Pune,North Indian,4.5,378,2024-10-01
+RPUN073,Pun Chinese Kitchen 73,Pune,Chinese,4.7,308,2023-12-25
+RPUN074,Pun Desserts Kitchen 74,Pune,Desserts,4.2,231,2024-02-08
+RPUN075,Pun Biryani Kitchen 75,Pune,Biryani,4.3,412,2025-04-06
+RPUN076,Pun Biryani Kitchen 76,Pune,Biryani,4.2,395,2024-09-15
+RPUN077,Pun South Indian Kitchen 77,Pune,South Indian,3.6,210,2024-05-13
+RPUN078,Pun Chinese Kitchen 78,Pune,Chinese,3.2,385,2024-07-08
+RPUN079,Pun South Indian Kitchen 79,Pune,South Indian,3.5,266,2024-06-18
+RPUN080,Pun Chinese Kitchen 80,Pune,Chinese,3.7,354,2025-06-05
+RPUN081,Pun Street Food Kitchen 81,Pune,Street Food,4.0,213,2025-07-24
+RPUN082,Pun North Indian Kitchen 82,Pune,North Indian,4.2,414,2025-08-23
+RPUN083,Pun Biryani Kitchen 83,Pune,Biryani,4.3,433,2025-03-09
+RPUN084,Pun Desserts Kitchen 84,Pune,Desserts,3.5,193,2025-01-21
+RPUN085,Pun North Indian Kitchen 85,Pune,North Indian,4.3,424,2025-03-25
+RPUN086,Pun Desserts Kitchen 86,Pune,Desserts,4.9,221,2024-06-20
+RPUN087,Pun Pizza Kitchen 87,Pune,Pizza,3.5,531,2025-11-22
+RPUN088,Pun North Indian Kitchen 88,Pune,North Indian,3.6,320,2024-03-29
+RPUN089,Pun Biryani Kitchen 89,Pune,Biryani,3.8,403,2024-03-02
+RPUN090,Pun Chinese Kitchen 90,Pune,Chinese,3.9,353,2024-09-17
+RPUN091,Pun South Indian Kitchen 91,Pune,South Indian,3.4,233,2025-02-20
+RPUN092,Pun Street Food Kitchen 92,Pune,Street Food,3.9,188,2025-02-10
+RPUN093,Pun Chinese Kitchen 93,Pune,Chinese,4.0,335,2025-02-17
+RPUN094,Pun Street Food Kitchen 94,Pune,Street Food,3.6,159,2024-06-29
+RPUN095,Pun Healthy Kitchen 95,Pune,Healthy,3.4,354,2024-05-24
+RPUN096,Pun Chinese Kitchen 96,Pune,Chinese,4.2,270,2024-07-22
+RPUN097,Pun North Indian Kitchen 97,Pune,North Indian,4.1,369,2024-11-25
+RPUN098,Pun Pizza Kitchen 98,Pune,Pizza,4.0,514,2024-08-10
+RPUN099,Pun Pizza Kitchen 99,Pune,Pizza,3.8,529,2024-02-23
+RPUN100,Pun Healthy Kitchen 100,Pune,Healthy,3.9,442,2025-06-07
+RPUN101,Pun Biryani Kitchen 101,Pune,Biryani,4.2,393,2024-10-05
+RPUN102,Pun Chinese Kitchen 102,Pune,Chinese,4.0,273,2024-08-06
+RPUN103,Pun Chinese Kitchen 103,Pune,Chinese,4.3,317,2025-06-09
+RPUN104,Pun Desserts Kitchen 104,Pune,Desserts,4.4,198,2025-09-30
+RPUN105,Pun Biryani Kitchen 105,Pune,Biryani,4.3,486,2024-11-21
+RPUN106,Pun Street Food Kitchen 106,Pune,Street Food,3.8,153,2024-03-30
+RPUN107,Pun Street Food Kitchen 107,Pune,Street Food,3.3,187,2024-01-16
+RPUN108,Pun Desserts Kitchen 108,Pune,Desserts,4.6,194,2025-06-20
+RPUN109,Pun Healthy Kitchen 109,Pune,Healthy,4.2,408,2025-07-07
+RPUN110,Pun Street Food Kitchen 110,Pune,Street Food,4.1,147,2025-07-03
+RPUN111,Pun Chinese Kitchen 111,Pune,Chinese,4.0,320,2024-10-26
+RPUN112,Pun North Indian Kitchen 112,Pune,North Indian,4.3,385,2025-06-03
+RPUN113,Pun Healthy Kitchen 113,Pune,Healthy,3.6,427,2023-10-31
+RPUN114,Pun Street Food Kitchen 114,Pune,Street Food,3.8,158,2025-09-06
+RPUN115,Pun Healthy Kitchen 115,Pune,Healthy,4.5,324,2026-01-28
+RPUN116,Pun Healthy Kitchen 116,Pune,Healthy,4.5,463,2025-04-16
+RPUN117,Pun Biryani Kitchen 117,Pune,Biryani,4.1,406,2026-01-13
+RPUN118,Pun Pizza Kitchen 118,Pune,Pizza,3.9,486,2024-04-16
+RPUN119,Pun Healthy Kitchen 119,Pune,Healthy,3.5,377,2025-06-05
+RCHE000,Che Chinese Kitchen 0,Chennai,Chinese,3.8,337,2025-02-20
+RCHE001,Che Healthy Kitchen 1,Chennai,Healthy,4.4,370,2023-10-24
+RCHE002,Che Healthy Kitchen 2,Chennai,Healthy,4.3,378,2024-04-21
+RCHE003,Che South Indian Kitchen 3,Chennai,South Indian,4.4,293,2025-04-15
+RCHE004,Che Pizza Kitchen 4,Chennai,Pizza,3.4,492,2026-01-02
+RCHE005,Che Street Food Kitchen 5,Chennai,Street Food,4.5,170,2025-12-28
+RCHE006,Che Healthy Kitchen 6,Chennai,Healthy,4.0,317,2024-09-14
+RCHE007,Che Chinese Kitchen 7,Chennai,Chinese,3.8,354,2025-12-14
+RCHE008,Che Biryani Kitchen 8,Chennai,Biryani,3.7,502,2023-10-29
+RCHE009,Che Desserts Kitchen 9,Chennai,Desserts,4.5,204,2025-09-12
+RCHE010,Che Pizza Kitchen 10,Chennai,Pizza,3.8,435,2025-09-11
+RCHE011,Che Pizza Kitchen 11,Chennai,Pizza,4.3,538,2024-01-02
+RCHE012,Che South Indian Kitchen 12,Chennai,South Indian,3.5,261,2026-01-07
+RCHE013,Che Desserts Kitchen 13,Chennai,Desserts,4.5,190,2025-04-09
+RCHE014,Che Healthy Kitchen 14,Chennai,Healthy,4.0,421,2025-07-08
+RCHE015,Che Street Food Kitchen 15,Chennai,Street Food,4.0,148,2026-01-26
+RCHE016,Che South Indian Kitchen 16,Chennai,South Indian,3.9,257,2025-12-14
+RCHE017,Che South Indian Kitchen 17,Chennai,South Indian,3.9,235,2023-12-26
+RCHE018,Che South Indian Kitchen 18,Chennai,South Indian,4.4,290,2025-04-30
+RCHE019,Che Desserts Kitchen 19,Chennai,Desserts,3.7,254,2024-01-02
+RCHE020,Che Street Food Kitchen 20,Chennai,Street Food,4.1,198,2024-06-02
+RCHE021,Che North Indian Kitchen 21,Chennai,North Indian,3.8,379,2023-12-19
+RCHE022,Che Healthy Kitchen 22,Chennai,Healthy,3.8,452,2025-05-28
+RCHE023,Che Biryani Kitchen 23,Chennai,Biryani,3.6,469,2024-12-25
+RCHE024,Che Desserts Kitchen 24,Chennai,Desserts,4.4,260,2024-01-29
+RCHE025,Che Healthy Kitchen 25,Chennai,Healthy,4.1,408,2026-01-08
+RCHE026,Che Healthy Kitchen 26,Chennai,Healthy,3.7,452,2025-09-10
+RCHE027,Che Chinese Kitchen 27,Chennai,Chinese,3.6,334,2024-09-07
+RCHE028,Che Healthy Kitchen 28,Chennai,Healthy,4.0,439,2025-03-09
+RCHE029,Che Biryani Kitchen 29,Chennai,Biryani,4.9,454,2025-11-26
+RCHE030,Che Desserts Kitchen 30,Chennai,Desserts,3.4,200,2025-07-04
+RCHE031,Che Healthy Kitchen 31,Chennai,Healthy,3.9,411,2024-07-02
+RCHE032,Che Desserts Kitchen 32,Chennai,Desserts,3.6,209,2025-02-07
+RCHE033,Che Chinese Kitchen 33,Chennai,Chinese,3.9,371,2023-11-19
+RCHE034,Che South Indian Kitchen 34,Chennai,South Indian,3.7,206,2024-08-17
+RCHE035,Che Desserts Kitchen 35,Chennai,Desserts,4.1,246,2025-06-27
+RCHE036,Che Street Food Kitchen 36,Chennai,Street Food,4.0,182,2024-12-27
+RCHE037,Che Pizza Kitchen 37,Chennai,Pizza,4.2,539,2024-01-27
+RCHE038,Che Chinese Kitchen 38,Chennai,Chinese,3.8,372,2024-12-17
+RCHE039,Che Healthy Kitchen 39,Chennai,Healthy,4.6,376,2024-05-18
+RCHE040,Che Street Food Kitchen 40,Chennai,Street Food,4.1,189,2025-03-18
+RCHE041,Che Street Food Kitchen 41,Chennai,Street Food,4.6,151,2023-12-24
+RCHE042,Che Pizza Kitchen 42,Chennai,Pizza,4.3,455,2024-12-08
+RCHE043,Che Biryani Kitchen 43,Chennai,Biryani,4.0,378,2025-01-03
+RCHE044,Che Chinese Kitchen 44,Chennai,Chinese,4.2,289,2024-04-16
+RCHE045,Che Street Food Kitchen 45,Chennai,Street Food,4.3,145,2024-11-08
+RCHE046,Che Street Food Kitchen 46,Chennai,Street Food,4.6,192,2024-11-20
+RCHE047,Che Healthy Kitchen 47,Chennai,Healthy,3.4,449,2024-10-07
+RCHE048,Che Desserts Kitchen 48,Chennai,Desserts,4.2,237,2024-03-29
+RCHE049,Che Pizza Kitchen 49,Chennai,Pizza,3.6,498,2023-12-05
+RCHE050,Che Desserts Kitchen 50,Chennai,Desserts,3.8,178,2024-06-07
+RCHE051,Che North Indian Kitchen 51,Chennai,North Indian,4.2,347,2025-07-31
+RCHE052,Che Pizza Kitchen 52,Chennai,Pizza,3.7,376,2025-02-27
+RCHE053,Che Pizza Kitchen 53,Chennai,Pizza,4.5,440,2025-08-16
+RCHE054,Che Pizza Kitchen 54,Chennai,Pizza,4.1,409,2023-11-26
+RCHE055,Che Healthy Kitchen 55,Chennai,Healthy,4.2,439,2025-04-02
+RCHE056,Che Pizza Kitchen 56,Chennai,Pizza,4.2,436,2024-09-22
+RCHE057,Che South Indian Kitchen 57,Chennai,South Indian,4.2,202,2025-05-22
+RCHE058,Che Chinese Kitchen 58,Chennai,Chinese,4.2,368,2024-03-09
+RCHE059,Che Chinese Kitchen 59,Chennai,Chinese,3.7,353,2024-02-11
+RCHE060,Che Healthy Kitchen 60,Chennai,Healthy,3.8,374,2023-11-19
+RCHE061,Che South Indian Kitchen 61,Chennai,South Indian,4.5,279,2024-12-31
+RCHE062,Che Chinese Kitchen 62,Chennai,Chinese,4.0,365,2024-04-09
+RCHE063,Che Biryani Kitchen 63,Chennai,Biryani,4.6,438,2025-12-10
+RCHE064,Che Desserts Kitchen 64,Chennai,Desserts,4.0,190,2025-11-08
+RCHE065,Che South Indian Kitchen 65,Chennai,South Indian,3.3,288,2025-08-28
+RCHE066,Che South Indian Kitchen 66,Chennai,South Indian,4.2,241,2024-12-10
+RCHE067,Che Desserts Kitchen 67,Chennai,Desserts,4.0,207,2025-10-20
+RCHE068,Che Chinese Kitchen 68,Chennai,Chinese,3.7,275,2025-07-02
+RCHE069,Che Desserts Kitchen 69,Chennai,Desserts,4.5,219,2024-05-20
+RCHE070,Che North Indian Kitchen 70,Chennai,North Indian,4.0,320,2025-03-28
+RCHE071,Che Healthy Kitchen 71,Chennai,Healthy,3.8,342,2025-08-04
+RCHE072,Che Street Food Kitchen 72,Chennai,Street Food,4.3,154,2025-01-18
+RCHE073,Che Pizza Kitchen 73,Chennai,Pizza,3.7,384,2024-02-08
+RCHE074,Che Healthy Kitchen 74,Chennai,Healthy,4.0,417,2025-03-14
+RCHE075,Che Healthy Kitchen 75,Chennai,Healthy,3.9,378,2025-01-04
+RCHE076,Che South Indian Kitchen 76,Chennai,South Indian,3.8,264,2024-01-20
+RCHE077,Che North Indian Kitchen 77,Chennai,North Indian,3.6,368,2025-01-25
+RCHE078,Che Street Food Kitchen 78,Chennai,Street Food,4.3,213,2025-08-07
+RCHE079,Che Healthy Kitchen 79,Chennai,Healthy,4.1,350,2024-11-11
+RCHE080,Che Chinese Kitchen 80,Chennai,Chinese,3.3,311,2026-01-19
+RCHE081,Che Biryani Kitchen 81,Chennai,Biryani,3.7,472,2024-08-25
+RCHE082,Che Pizza Kitchen 82,Chennai,Pizza,3.7,386,2025-06-06
+RCHE083,Che Biryani Kitchen 83,Chennai,Biryani,3.7,481,2025-08-02
+RCHE084,Che North Indian Kitchen 84,Chennai,North Indian,4.2,364,2025-05-17
+RCHE085,Che Street Food Kitchen 85,Chennai,Street Food,4.0,213,2024-03-10
+RCHE086,Che South Indian Kitchen 86,Chennai,South Indian,4.1,271,2024-05-25
+RCHE087,Che Street Food Kitchen 87,Chennai,Street Food,3.9,169,2025-04-12
+RCHE088,Che South Indian Kitchen 88,Chennai,South Indian,3.6,235,2024-03-21
+RCHE089,Che Healthy Kitchen 89,Chennai,Healthy,3.8,422,2024-10-31
+RCHE090,Che Pizza Kitchen 90,Chennai,Pizza,4.1,379,2024-07-01
+RCHE091,Che Desserts Kitchen 91,Chennai,Desserts,4.3,180,2025-08-30
+RCHE092,Che Pizza Kitchen 92,Chennai,Pizza,3.6,374,2024-02-22
+RCHE093,Che Street Food Kitchen 93,Chennai,Street Food,4.9,196,2024-08-28
+RCHE094,Che Healthy Kitchen 94,Chennai,Healthy,3.5,338,2025-12-16
+RCHE095,Che Pizza Kitchen 95,Chennai,Pizza,4.4,456,2025-12-16
+RCHE096,Che Pizza Kitchen 96,Chennai,Pizza,3.8,500,2024-01-03
+RCHE097,Che North Indian Kitchen 97,Chennai,North Indian,4.4,381,2023-11-28
+RCHE098,Che Biryani Kitchen 98,Chennai,Biryani,4.2,445,2024-07-04
+RCHE099,Che Biryani Kitchen 99,Chennai,Biryani,3.6,400,2025-11-29
+RCHE100,Che Healthy Kitchen 100,Chennai,Healthy,3.8,464,2023-11-22
+RCHE101,Che North Indian Kitchen 101,Chennai,North Indian,4.1,324,2024-02-23
+RCHE102,Che North Indian Kitchen 102,Chennai,North Indian,4.7,379,2025-10-05
+RCHE103,Che Chinese Kitchen 103,Chennai,Chinese,3.9,264,2025-08-15
+RCHE104,Che Pizza Kitchen 104,Chennai,Pizza,4.0,395,2025-02-09
+RCHE105,Che Street Food Kitchen 105,Chennai,Street Food,3.7,215,2024-12-26
+RCHE106,Che Healthy Kitchen 106,Chennai,Healthy,3.4,415,2024-07-29
+RCHE107,Che Street Food Kitchen 107,Chennai,Street Food,4.0,168,2024-04-30
+RCHE108,Che Biryani Kitchen 108,Chennai,Biryani,4.1,399,2025-06-12
+RCHE109,Che Pizza Kitchen 109,Chennai,Pizza,3.9,443,2024-12-07
+RCHE110,Che Chinese Kitchen 110,Chennai,Chinese,3.9,308,2025-07-20
+RCHE111,Che South Indian Kitchen 111,Chennai,South Indian,3.7,254,2025-07-24
+RCHE112,Che Desserts Kitchen 112,Chennai,Desserts,4.2,214,2025-09-15
+RCHE113,Che Street Food Kitchen 113,Chennai,Street Food,3.5,163,2024-02-04
+RCHE114,Che South Indian Kitchen 114,Chennai,South Indian,3.6,214,2025-09-03
+RCHE115,Che Healthy Kitchen 115,Chennai,Healthy,3.9,374,2025-12-21
+RCHE116,Che Pizza Kitchen 116,Chennai,Pizza,3.8,387,2024-05-08
+RCHE117,Che Chinese Kitchen 117,Chennai,Chinese,4.0,278,2024-09-28
+RCHE118,Che Healthy Kitchen 118,Chennai,Healthy,4.3,320,2024-02-01
+RCHE119,Che Pizza Kitchen 119,Chennai,Pizza,4.0,428,2024-03-30
+RMUM000,Mum Biryani Kitchen 0,Mumbai,Biryani,4.4,432,2025-04-27
+RMUM001,Mum Biryani Kitchen 1,Mumbai,Biryani,4.3,426,2024-09-07
+RMUM002,Mum Desserts Kitchen 2,Mumbai,Desserts,3.8,201,2024-11-06
+RMUM003,Mum Street Food Kitchen 3,Mumbai,Street Food,3.3,178,2025-04-02
+RMUM004,Mum Pizza Kitchen 4,Mumbai,Pizza,4.4,521,2024-05-25
+RMUM005,Mum Pizza Kitchen 5,Mumbai,Pizza,3.7,458,2024-04-21
+RMUM006,Mum Street Food Kitchen 6,Mumbai,Street Food,4.3,160,2023-11-28
+RMUM007,Mum Chinese Kitchen 7,Mumbai,Chinese,4.2,330,2025-04-14
+RMUM008,Mum Desserts Kitchen 8,Mumbai,Desserts,4.0,191,2024-10-18
+RMUM009,Mum Street Food Kitchen 9,Mumbai,Street Food,3.7,156,2024-01-30
+RMUM010,Mum Desserts Kitchen 10,Mumbai,Desserts,4.0,247,2025-04-11
+RMUM011,Mum South Indian Kitchen 11,Mumbai,South Indian,4.3,240,2024-03-07
+RMUM012,Mum Healthy Kitchen 12,Mumbai,Healthy,3.9,386,2025-07-02
+RMUM013,Mum Desserts Kitchen 13,Mumbai,Desserts,3.7,225,2025-08-04
+RMUM014,Mum Pizza Kitchen 14,Mumbai,Pizza,4.0,393,2025-10-28
+RMUM015,Mum Chinese Kitchen 15,Mumbai,Chinese,4.1,301,2024-05-10
+RMUM016,Mum Desserts Kitchen 16,Mumbai,Desserts,4.1,206,2024-06-20
+RMUM017,Mum Desserts Kitchen 17,Mumbai,Desserts,3.9,245,2024-04-11
+RMUM018,Mum Chinese Kitchen 18,Mumbai,Chinese,4.0,351,2024-09-02
+RMUM019,Mum Street Food Kitchen 19,Mumbai,Street Food,3.9,144,2025-11-19
+RMUM020,Mum Desserts Kitchen 20,Mumbai,Desserts,4.4,189,2024-10-18
+RMUM021,Mum Street Food Kitchen 21,Mumbai,Street Food,4.0,196,2024-03-12
+RMUM022,Mum Desserts Kitchen 22,Mumbai,Desserts,3.8,200,2023-11-10
+RMUM023,Mum Desserts Kitchen 23,Mumbai,Desserts,3.8,232,2025-07-05
+RMUM024,Mum Healthy Kitchen 24,Mumbai,Healthy,3.7,417,2024-05-06
+RMUM025,Mum South Indian Kitchen 25,Mumbai,South Indian,4.3,230,2024-10-07
+RMUM026,Mum Desserts Kitchen 26,Mumbai,Desserts,3.5,232,2025-09-12
+RMUM027,Mum North Indian Kitchen 27,Mumbai,North Indian,4.2,391,2025-05-10
+RMUM028,Mum North Indian Kitchen 28,Mumbai,North Indian,4.3,411,2025-01-18
+RMUM029,Mum North Indian Kitchen 29,Mumbai,North Indian,4.0,356,2024-04-16
+RMUM030,Mum Biryani Kitchen 30,Mumbai,Biryani,4.2,445,2024-08-28
+RMUM031,Mum Healthy Kitchen 31,Mumbai,Healthy,3.8,317,2025-10-21
+RMUM032,Mum Desserts Kitchen 32,Mumbai,Desserts,3.5,180,2025-02-20
+RMUM033,Mum Desserts Kitchen 33,Mumbai,Desserts,4.1,233,2023-12-10
+RMUM034,Mum Biryani Kitchen 34,Mumbai,Biryani,3.9,488,2024-07-28
+RMUM035,Mum South Indian Kitchen 35,Mumbai,South Indian,3.6,295,2025-07-15
+RMUM036,Mum North Indian Kitchen 36,Mumbai,North Indian,4.1,370,2025-03-19
+RMUM037,Mum South Indian Kitchen 37,Mumbai,South Indian,4.0,266,2025-04-08
+RMUM038,Mum Street Food Kitchen 38,Mumbai,Street Food,3.8,153,2024-03-11
+RMUM039,Mum South Indian Kitchen 39,Mumbai,South Indian,4.2,276,2024-04-08
+RMUM040,Mum Pizza Kitchen 40,Mumbai,Pizza,4.5,373,2024-10-06
+RMUM041,Mum Pizza Kitchen 41,Mumbai,Pizza,4.0,380,2024-10-16
+RMUM042,Mum Biryani Kitchen 42,Mumbai,Biryani,4.2,491,2025-07-02
+RMUM043,Mum Chinese Kitchen 43,Mumbai,Chinese,4.1,338,2023-12-12
+RMUM044,Mum North Indian Kitchen 44,Mumbai,North Indian,4.0,381,2025-08-19
+RMUM045,Mum North Indian Kitchen 45,Mumbai,North Indian,3.7,290,2023-11-20
+RMUM046,Mum Pizza Kitchen 46,Mumbai,Pizza,4.3,363,2024-08-27
+RMUM047,Mum North Indian Kitchen 47,Mumbai,North Indian,4.3,342,2024-06-13
+RMUM048,Mum North Indian Kitchen 48,Mumbai,North Indian,4.5,353,2025-07-19
+RMUM049,Mum South Indian Kitchen 49,Mumbai,South Indian,4.2,218,2024-05-01
+RMUM050,Mum Street Food Kitchen 50,Mumbai,Street Food,3.8,148,2026-01-07
+RMUM051,Mum Chinese Kitchen 51,Mumbai,Chinese,3.4,356,2025-08-08
+RMUM052,Mum Desserts Kitchen 52,Mumbai,Desserts,4.4,216,2025-06-08
+RMUM053,Mum Biryani Kitchen 53,Mumbai,Biryani,3.6,395,2025-06-07
+RMUM054,Mum Chinese Kitchen 54,Mumbai,Chinese,3.9,274,2024-05-14
+RMUM055,Mum North Indian Kitchen 55,Mumbai,North Indian,4.2,371,2024-03-04
+RMUM056,Mum North Indian Kitchen 56,Mumbai,North Indian,3.5,344,2025-06-16
+RMUM057,Mum Biryani Kitchen 57,Mumbai,Biryani,3.8,414,2024-07-11
+RMUM058,Mum South Indian Kitchen 58,Mumbai,South Indian,3.6,207,2024-08-22
+RMUM059,Mum North Indian Kitchen 59,Mumbai,North Indian,4.3,314,2025-05-14
+RMUM060,Mum Pizza Kitchen 60,Mumbai,Pizza,4.3,391,2024-05-30
+RMUM061,Mum Desserts Kitchen 61,Mumbai,Desserts,3.9,240,2025-09-03
+RMUM062,Mum Street Food Kitchen 62,Mumbai,Street Food,3.3,203,2025-12-20
+RMUM063,Mum Pizza Kitchen 63,Mumbai,Pizza,3.6,450,2025-01-19
+RMUM064,Mum South Indian Kitchen 64,Mumbai,South Indian,3.9,206,2025-05-26
+RMUM065,Mum Desserts Kitchen 65,Mumbai,Desserts,3.7,187,2024-07-11
+RMUM066,Mum South Indian Kitchen 66,Mumbai,South Indian,4.0,232,2025-01-30
+RMUM067,Mum Biryani Kitchen 67,Mumbai,Biryani,4.8,479,2025-05-26
+RMUM068,Mum Street Food Kitchen 68,Mumbai,Street Food,4.6,180,2026-01-01
+RMUM069,Mum Pizza Kitchen 69,Mumbai,Pizza,3.5,447,2024-07-13
+RMUM070,Mum Healthy Kitchen 70,Mumbai,Healthy,4.3,433,2024-02-23
+RMUM071,Mum Pizza Kitchen 71,Mumbai,Pizza,3.6,365,2025-10-14
+RMUM072,Mum Healthy Kitchen 72,Mumbai,Healthy,4.0,410,2024-08-11
+RMUM073,Mum Pizza Kitchen 73,Mumbai,Pizza,3.5,455,2024-08-09
+RMUM074,Mum Chinese Kitchen 74,Mumbai,Chinese,3.7,281,2025-01-26
+RMUM075,Mum Healthy Kitchen 75,Mumbai,Healthy,3.9,365,2025-08-21
+RMUM076,Mum Desserts Kitchen 76,Mumbai,Desserts,4.0,263,2025-08-19
+RMUM077,Mum Street Food Kitchen 77,Mumbai,Street Food,3.5,175,2025-02-21
+RMUM078,Mum Desserts Kitchen 78,Mumbai,Desserts,3.9,241,2025-02-09
+RMUM079,Mum Biryani Kitchen 79,Mumbai,Biryani,4.8,391,2023-12-06
+RMUM080,Mum Healthy Kitchen 80,Mumbai,Healthy,3.8,394,2025-08-02
+RMUM081,Mum Street Food Kitchen 81,Mumbai,Street Food,4.3,202,2025-03-23
+RMUM082,Mum North Indian Kitchen 82,Mumbai,North Indian,3.6,425,2025-06-14
+RMUM083,Mum Desserts Kitchen 83,Mumbai,Desserts,3.5,255,2024-07-24
+RMUM084,Mum Desserts Kitchen 84,Mumbai,Desserts,4.4,228,2024-04-28
+RMUM085,Mum North Indian Kitchen 85,Mumbai,North Indian,3.9,430,2024-05-15
+RMUM086,Mum Pizza Kitchen 86,Mumbai,Pizza,4.1,377,2025-05-04
+RMUM087,Mum Chinese Kitchen 87,Mumbai,Chinese,4.0,331,2024-11-27
+RMUM088,Mum Street Food Kitchen 88,Mumbai,Street Food,4.1,167,2025-04-15
+RMUM089,Mum Healthy Kitchen 89,Mumbai,Healthy,4.1,422,2025-11-06
+RMUM090,Mum Desserts Kitchen 90,Mumbai,Desserts,3.6,199,2025-05-05
+RMUM091,Mum Healthy Kitchen 91,Mumbai,Healthy,4.2,455,2025-11-19
+RMUM092,Mum Healthy Kitchen 92,Mumbai,Healthy,3.6,423,2025-07-05
+RMUM093,Mum Desserts Kitchen 93,Mumbai,Desserts,3.8,204,2025-08-26
+RMUM094,Mum Desserts Kitchen 94,Mumbai,Desserts,3.4,242,2024-02-02
+RMUM095,Mum Pizza Kitchen 95,Mumbai,Pizza,4.4,524,2024-03-13
+RMUM096,Mum North Indian Kitchen 96,Mumbai,North Indian,3.7,400,2025-09-08
+RMUM097,Mum Street Food Kitchen 97,Mumbai,Street Food,3.6,172,2025-12-16
+RMUM098,Mum Biryani Kitchen 98,Mumbai,Biryani,3.8,493,2025-04-25
+RMUM099,Mum North Indian Kitchen 99,Mumbai,North Indian,4.3,384,2024-12-28
+RMUM100,Mum North Indian Kitchen 100,Mumbai,North Indian,3.9,424,2024-01-05
+RMUM101,Mum North Indian Kitchen 101,Mumbai,North Indian,4.5,392,2024-02-24
+RMUM102,Mum North Indian Kitchen 102,Mumbai,North Indian,3.7,382,2025-11-25
+RMUM103,Mum North Indian Kitchen 103,Mumbai,North Indian,4.2,317,2025-11-29
+RMUM104,Mum Healthy Kitchen 104,Mumbai,Healthy,4.0,319,2024-08-13
+RMUM105,Mum North Indian Kitchen 105,Mumbai,North Indian,3.8,316,2024-10-19
+RMUM106,Mum Street Food Kitchen 106,Mumbai,Street Food,3.8,192,2026-01-16
+RMUM107,Mum Street Food Kitchen 107,Mumbai,Street Food,4.2,202,2025-01-03
+RMUM108,Mum Chinese Kitchen 108,Mumbai,Chinese,4.0,326,2024-09-21
+RMUM109,Mum Chinese Kitchen 109,Mumbai,Chinese,4.1,375,2024-06-28
+RMUM110,Mum Desserts Kitchen 110,Mumbai,Desserts,4.4,187,2023-11-04
+RMUM111,Mum Healthy Kitchen 111,Mumbai,Healthy,3.4,447,2024-02-04
+RMUM112,Mum Biryani Kitchen 112,Mumbai,Biryani,4.2,337,2024-07-16
+RMUM113,Mum Biryani Kitchen 113,Mumbai,Biryani,4.1,498,2025-06-04
+RMUM114,Mum Healthy Kitchen 114,Mumbai,Healthy,3.6,341,2025-08-24
+RMUM115,Mum South Indian Kitchen 115,Mumbai,South Indian,4.3,210,2025-11-19
+RMUM116,Mum Street Food Kitchen 116,Mumbai,Street Food,4.1,163,2024-05-07
+RMUM117,Mum South Indian Kitchen 117,Mumbai,South Indian,3.8,209,2025-11-23
+RMUM118,Mum Pizza Kitchen 118,Mumbai,Pizza,3.6,517,2024-02-14
+RMUM119,Mum South Indian Kitchen 119,Mumbai,South Indian,4.0,259,2025-07-21
+RDEL000,Del Biryani Kitchen 0,Delhi,Biryani,3.6,340,2025-06-16
+RDEL001,Del North Indian Kitchen 1,Delhi,North Indian,4.4,388,2024-09-12
+RDEL002,Del South Indian Kitchen 2,Delhi,South Indian,3.9,223,2023-11-09
+RDEL003,Del Biryani Kitchen 3,Delhi,Biryani,4.3,477,2024-06-24
+RDEL004,Del North Indian Kitchen 4,Delhi,North Indian,4.3,352,2025-11-18
+RDEL005,Del North Indian Kitchen 5,Delhi,North Indian,3.7,416,2024-10-23
+RDEL006,Del Desserts Kitchen 6,Delhi,Desserts,4.1,180,2024-09-16
+RDEL007,Del North Indian Kitchen 7,Delhi,North Indian,4.4,339,2026-02-02
+RDEL008,Del Healthy Kitchen 8,Delhi,Healthy,4.6,375,2025-04-26
+RDEL009,Del South Indian Kitchen 9,Delhi,South Indian,3.8,294,2024-12-08
+RDEL010,Del Biryani Kitchen 10,Delhi,Biryani,3.7,448,2025-02-06
+RDEL011,Del Street Food Kitchen 11,Delhi,Street Food,3.3,186,2025-12-15
+RDEL012,Del North Indian Kitchen 12,Delhi,North Indian,4.2,323,2024-02-17
+RDEL013,Del Biryani Kitchen 13,Delhi,Biryani,4.4,430,2023-12-30
+RDEL014,Del Healthy Kitchen 14,Delhi,Healthy,4.0,424,2024-09-03
+RDEL015,Del North Indian Kitchen 15,Delhi,North Indian,3.2,431,2024-03-21
+RDEL016,Del South Indian Kitchen 16,Delhi,South Indian,4.0,248,2025-09-02
+RDEL017,Del Biryani Kitchen 17,Delhi,Biryani,3.7,397,2024-08-24
+RDEL018,Del Pizza Kitchen 18,Delhi,Pizza,4.0,412,2025-12-31
+RDEL019,Del North Indian Kitchen 19,Delhi,North Indian,4.0,337,2025-12-28
+RDEL020,Del Desserts Kitchen 20,Delhi,Desserts,3.7,243,2024-02-25
+RDEL021,Del Healthy Kitchen 21,Delhi,Healthy,3.9,345,2024-06-16
+RDEL022,Del Street Food Kitchen 22,Delhi,Street Food,3.5,189,2025-03-11
+RDEL023,Del Biryani Kitchen 23,Delhi,Biryani,3.8,371,2024-04-03
+RDEL024,Del Pizza Kitchen 24,Delhi,Pizza,3.4,440,2025-03-03
+RDEL025,Del Pizza Kitchen 25,Delhi,Pizza,3.8,445,2026-01-09
+RDEL026,Del Pizza Kitchen 26,Delhi,Pizza,3.9,424,2024-10-12
+RDEL027,Del Pizza Kitchen 27,Delhi,Pizza,4.4,466,2024-07-09
+RDEL028,Del Chinese Kitchen 28,Delhi,Chinese,4.0,302,2024-09-08
+RDEL029,Del South Indian Kitchen 29,Delhi,South Indian,3.8,215,2025-06-10
+RDEL030,Del Desserts Kitchen 30,Delhi,Desserts,3.8,261,2024-01-12
+RDEL031,Del South Indian Kitchen 31,Delhi,South Indian,4.4,281,2023-12-30
+RDEL032,Del Chinese Kitchen 32,Delhi,Chinese,4.2,265,2024-01-07
+RDEL033,Del Healthy Kitchen 33,Delhi,Healthy,4.0,371,2025-10-28
+RDEL034,Del Desserts Kitchen 34,Delhi,Desserts,4.5,236,2025-07-08
+RDEL035,Del Healthy Kitchen 35,Delhi,Healthy,4.2,437,2025-02-15
+RDEL036,Del Healthy Kitchen 36,Delhi,Healthy,4.0,385,2025-07-05
+RDEL037,Del Street Food Kitchen 37,Delhi,Street Food,3.7,213,2023-11-02
+RDEL038,Del Street Food Kitchen 38,Delhi,Street Food,4.2,182,2025-12-05
+RDEL039,Del South Indian Kitchen 39,Delhi,South Indian,4.5,266,2025-02-23
+RDEL040,Del Chinese Kitchen 40,Delhi,Chinese,3.4,331,2025-11-27
+RDEL041,Del Street Food Kitchen 41,Delhi,Street Food,4.7,188,2025-04-08
+RDEL042,Del Biryani Kitchen 42,Delhi,Biryani,3.6,370,2024-10-08
+RDEL043,Del Chinese Kitchen 43,Delhi,Chinese,3.8,361,2024-01-19
+RDEL044,Del Street Food Kitchen 44,Delhi,Street Food,4.4,150,2025-12-05
+RDEL045,Del South Indian Kitchen 45,Delhi,South Indian,4.0,282,2024-05-02
+RDEL046,Del North Indian Kitchen 46,Delhi,North Indian,3.6,296,2024-08-26
+RDEL047,Del Healthy Kitchen 47,Delhi,Healthy,3.7,319,2024-05-11
+RDEL048,Del Pizza Kitchen 48,Delhi,Pizza,4.4,518,2025-11-29
+RDEL049,Del South Indian Kitchen 49,Delhi,South Indian,3.8,257,2025-03-09
+RDEL050,Del Street Food Kitchen 50,Delhi,Street Food,4.9,199,2025-04-29
+RDEL051,Del Biryani Kitchen 51,Delhi,Biryani,3.9,408,2024-06-27
+RDEL052,Del Chinese Kitchen 52,Delhi,Chinese,3.6,289,2025-01-05
+RDEL053,Del South Indian Kitchen 53,Delhi,South Indian,3.8,279,2024-03-03
+RDEL054,Del Street Food Kitchen 54,Delhi,Street Food,3.3,177,2025-11-28
+RDEL055,Del Biryani Kitchen 55,Delhi,Biryani,4.3,438,2025-05-28
+RDEL056,Del Street Food Kitchen 56,Delhi,Street Food,3.8,175,2025-07-28
+RDEL057,Del North Indian Kitchen 57,Delhi,North Indian,4.3,431,2024-08-18
+RDEL058,Del Healthy Kitchen 58,Delhi,Healthy,3.9,448,2025-01-11
+RDEL059,Del Healthy Kitchen 59,Delhi,Healthy,4.2,448,2024-03-24
+RDEL060,Del Chinese Kitchen 60,Delhi,Chinese,3.8,347,2023-12-16
+RDEL061,Del Street Food Kitchen 61,Delhi,Street Food,3.8,191,2024-11-25
+RDEL062,Del Biryani Kitchen 62,Delhi,Biryani,4.0,411,2024-04-14
+RDEL063,Del North Indian Kitchen 63,Delhi,North Indian,4.4,327,2024-08-09
+RDEL064,Del North Indian Kitchen 64,Delhi,North Indian,3.9,402,2024-05-23
+RDEL065,Del Healthy Kitchen 65,Delhi,Healthy,4.3,430,2026-01-29
+RDEL066,Del Desserts Kitchen 66,Delhi,Desserts,3.8,231,2024-07-23
+RDEL067,Del North Indian Kitchen 67,Delhi,North Indian,4.1,309,2025-03-13
+RDEL068,Del Pizza Kitchen 68,Delhi,Pizza,3.6,470,2024-04-29
+RDEL069,Del Healthy Kitchen 69,Delhi,Healthy,3.8,442,2024-08-14
+RDEL070,Del Street Food Kitchen 70,Delhi,Street Food,4.6,144,2025-12-26
+RDEL071,Del South Indian Kitchen 71,Delhi,South Indian,3.9,217,2025-10-14
+RDEL072,Del North Indian Kitchen 72,Delhi,North Indian,4.3,328,2024-09-26
+RDEL073,Del North Indian Kitchen 73,Delhi,North Indian,3.7,356,2025-01-12
+RDEL074,Del Street Food Kitchen 74,Delhi,Street Food,4.2,154,2024-08-06
+RDEL075,Del North Indian Kitchen 75,Delhi,North Indian,4.5,398,2024-08-16
+RDEL076,Del North Indian Kitchen 76,Delhi,North Indian,4.2,398,2025-04-06
+RDEL077,Del Street Food Kitchen 77,Delhi,Street Food,3.9,177,2024-10-25
+RDEL078,Del South Indian Kitchen 78,Delhi,South Indian,4.5,203,2025-11-16
+RDEL079,Del Pizza Kitchen 79,Delhi,Pizza,3.4,384,2024-01-18
+RDEL080,Del South Indian Kitchen 80,Delhi,South Indian,4.1,233,2025-06-25
+RDEL081,Del Biryani Kitchen 81,Delhi,Biryani,4.3,406,2025-10-26
+RDEL082,Del South Indian Kitchen 82,Delhi,South Indian,4.4,220,2026-01-21
+RDEL083,Del Chinese Kitchen 83,Delhi,Chinese,3.5,297,2025-09-21
+RDEL084,Del North Indian Kitchen 84,Delhi,North Indian,4.2,331,2024-07-14
+RDEL085,Del South Indian Kitchen 85,Delhi,South Indian,4.0,273,2025-04-03
+RDEL086,Del South Indian Kitchen 86,Delhi,South Indian,3.3,294,2025-03-10
+RDEL087,Del North Indian Kitchen 87,Delhi,North Indian,3.7,423,2024-12-23
+RDEL088,Del Pizza Kitchen 88,Delhi,Pizza,3.6,451,2024-11-23
+RDEL089,Del Pizza Kitchen 89,Delhi,Pizza,4.6,420,2024-12-08
+RDEL090,Del Street Food Kitchen 90,Delhi,Street Food,4.6,208,2025-06-10
+RDEL091,Del Biryani Kitchen 91,Delhi,Biryani,3.4,411,2024-11-04
+RDEL092,Del Biryani Kitchen 92,Delhi,Biryani,4.6,431,2024-07-09
+RDEL093,Del Biryani Kitchen 93,Delhi,Biryani,4.0,347,2024-01-01
+RDEL094,Del Pizza Kitchen 94,Delhi,Pizza,4.1,390,2024-12-29
+RDEL095,Del North Indian Kitchen 95,Delhi,North Indian,3.7,288,2024-06-12
+RDEL096,Del Healthy Kitchen 96,Delhi,Healthy,4.0,365,2024-04-08
+RDEL097,Del South Indian Kitchen 97,Delhi,South Indian,4.0,258,2024-02-02
+RDEL098,Del Biryani Kitchen 98,Delhi,Biryani,4.2,425,2026-01-17
+RDEL099,Del Healthy Kitchen 99,Delhi,Healthy,3.8,352,2023-11-27
+RDEL100,Del Pizza Kitchen 100,Delhi,Pizza,3.6,482,2024-07-12
+RDEL101,Del South Indian Kitchen 101,Delhi,South Indian,4.0,280,2024-02-06
+RDEL102,Del Pizza Kitchen 102,Delhi,Pizza,4.0,449,2024-08-04
+RDEL103,Del Street Food Kitchen 103,Delhi,Street Food,3.5,166,2025-03-22
+RDEL104,Del Street Food Kitchen 104,Delhi,Street Food,4.1,193,2024-08-18
+RDEL105,Del Pizza Kitchen 105,Delhi,Pizza,3.3,375,2024-02-01
+RDEL106,Del Desserts Kitchen 106,Delhi,Desserts,3.8,191,2025-02-23
+RDEL107,Del Healthy Kitchen 107,Delhi,Healthy,4.8,344,2025-12-14
+RDEL108,Del Biryani Kitchen 108,Delhi,Biryani,4.6,419,2025-01-29
+RDEL109,Del Chinese Kitchen 109,Delhi,Chinese,4.8,385,2025-09-01
+RDEL110,Del Healthy Kitchen 110,Delhi,Healthy,4.1,352,2025-11-07
+RDEL111,Del South Indian Kitchen 111,Delhi,South Indian,4.5,263,2025-05-22
+RDEL112,Del Pizza Kitchen 112,Delhi,Pizza,3.6,425,2024-03-25
+RDEL113,Del Desserts Kitchen 113,Delhi,Desserts,4.2,201,2024-09-23
+RDEL114,Del Chinese Kitchen 114,Delhi,Chinese,3.9,390,2024-03-12
+RDEL115,Del Street Food Kitchen 115,Delhi,Street Food,4.2,150,2025-08-21
+RDEL116,Del North Indian Kitchen 116,Delhi,North Indian,3.8,349,2025-06-23
+RDEL117,Del South Indian Kitchen 117,Delhi,South Indian,3.0,282,2024-05-03
+RDEL118,Del Street Food Kitchen 118,Delhi,Street Food,3.8,212,2025-08-24
+RDEL119,Del South Indian Kitchen 119,Delhi,South Indian,4.4,267,2023-11-18
+RKOL000,Kol Chinese Kitchen 0,Kolkata,Chinese,4.5,294,2023-10-25
+RKOL001,Kol Chinese Kitchen 1,Kolkata,Chinese,4.0,338,2024-12-29
+RKOL002,Kol Biryani Kitchen 2,Kolkata,Biryani,3.7,450,2024-10-07
+RKOL003,Kol Chinese Kitchen 3,Kolkata,Chinese,4.4,349,2024-08-20
+RKOL004,Kol Desserts Kitchen 4,Kolkata,Desserts,3.9,224,2024-02-03
+RKOL005,Kol South Indian Kitchen 5,Kolkata,South Indian,3.8,288,2024-01-11
+RKOL006,Kol South Indian Kitchen 6,Kolkata,South Indian,3.9,229,2024-12-11
+RKOL007,Kol Chinese Kitchen 7,Kolkata,Chinese,3.4,300,2025-10-14
+RKOL008,Kol Biryani Kitchen 8,Kolkata,Biryani,3.2,373,2024-02-26
+RKOL009,Kol Chinese Kitchen 9,Kolkata,Chinese,4.2,352,2024-12-06
+RKOL010,Kol South Indian Kitchen 10,Kolkata,South Indian,4.2,237,2024-11-26
+RKOL011,Kol Desserts Kitchen 11,Kolkata,Desserts,4.4,250,2025-02-24
+RKOL012,Kol North Indian Kitchen 12,Kolkata,North Indian,4.0,316,2025-02-09
+RKOL013,Kol Chinese Kitchen 13,Kolkata,Chinese,4.1,383,2025-01-16
+RKOL014,Kol Pizza Kitchen 14,Kolkata,Pizza,4.1,486,2025-06-04
+RKOL015,Kol Chinese Kitchen 15,Kolkata,Chinese,3.7,318,2024-08-10
+RKOL016,Kol North Indian Kitchen 16,Kolkata,North Indian,4.1,325,2025-04-19
+RKOL017,Kol Street Food Kitchen 17,Kolkata,Street Food,3.8,185,2024-01-23
+RKOL018,Kol North Indian Kitchen 18,Kolkata,North Indian,4.0,345,2024-06-29
+RKOL019,Kol Chinese Kitchen 19,Kolkata,Chinese,4.2,381,2025-09-09
+RKOL020,Kol Desserts Kitchen 20,Kolkata,Desserts,3.6,247,2024-06-19
+RKOL021,Kol Healthy Kitchen 21,Kolkata,Healthy,4.2,359,2024-08-18
+RKOL022,Kol Street Food Kitchen 22,Kolkata,Street Food,4.3,166,2025-01-20
+RKOL023,Kol South Indian Kitchen 23,Kolkata,South Indian,3.7,200,2025-10-20
+RKOL024,Kol Healthy Kitchen 24,Kolkata,Healthy,3.7,431,2025-02-17
+RKOL025,Kol South Indian Kitchen 25,Kolkata,South Indian,4.0,285,2025-02-04
+RKOL026,Kol Chinese Kitchen 26,Kolkata,Chinese,4.2,293,2025-02-14
+RKOL027,Kol Healthy Kitchen 27,Kolkata,Healthy,4.3,359,2026-01-14
+RKOL028,Kol South Indian Kitchen 28,Kolkata,South Indian,3.7,298,2025-04-22
+RKOL029,Kol South Indian Kitchen 29,Kolkata,South Indian,4.6,282,2023-12-11
+RKOL030,Kol North Indian Kitchen 30,Kolkata,North Indian,3.7,352,2024-04-10
+RKOL031,Kol Biryani Kitchen 31,Kolkata,Biryani,4.3,474,2024-06-30
+RKOL032,Kol Street Food Kitchen 32,Kolkata,Street Food,4.1,176,2026-01-26
+RKOL033,Kol Street Food Kitchen 33,Kolkata,Street Food,4.2,170,2025-08-09
+RKOL034,Kol Chinese Kitchen 34,Kolkata,Chinese,3.5,270,2024-04-19
+RKOL035,Kol Chinese Kitchen 35,Kolkata,Chinese,4.8,264,2024-09-10
+RKOL036,Kol Chinese Kitchen 36,Kolkata,Chinese,3.3,314,2024-07-24
+RKOL037,Kol Pizza Kitchen 37,Kolkata,Pizza,3.8,416,2025-11-05
+RKOL038,Kol Pizza Kitchen 38,Kolkata,Pizza,3.4,527,2025-06-06
+RKOL039,Kol Biryani Kitchen 39,Kolkata,Biryani,3.6,444,2024-12-11
+RKOL040,Kol South Indian Kitchen 40,Kolkata,South Indian,3.9,237,2025-07-16
+RKOL041,Kol Desserts Kitchen 41,Kolkata,Desserts,3.9,185,2024-06-09
+RKOL042,Kol Healthy Kitchen 42,Kolkata,Healthy,4.2,322,2025-06-16
+RKOL043,Kol South Indian Kitchen 43,Kolkata,South Indian,4.0,250,2025-07-10
+RKOL044,Kol Healthy Kitchen 44,Kolkata,Healthy,4.2,427,2024-06-24
+RKOL045,Kol Street Food Kitchen 45,Kolkata,Street Food,4.0,158,2025-02-21
+RKOL046,Kol South Indian Kitchen 46,Kolkata,South Indian,3.8,266,2024-07-22
+RKOL047,Kol Healthy Kitchen 47,Kolkata,Healthy,4.5,354,2024-04-01
+RKOL048,Kol Biryani Kitchen 48,Kolkata,Biryani,3.7,467,2025-08-02
+RKOL049,Kol Street Food Kitchen 49,Kolkata,Street Food,4.3,173,2025-03-04
+RKOL050,Kol Street Food Kitchen 50,Kolkata,Street Food,4.2,191,2024-01-23
+RKOL051,Kol South Indian Kitchen 51,Kolkata,South Indian,3.6,274,2024-03-22
+RKOL052,Kol North Indian Kitchen 52,Kolkata,North Indian,4.9,430,2025-11-05
+RKOL053,Kol Street Food Kitchen 53,Kolkata,Street Food,3.8,154,2025-08-26
+RKOL054,Kol Healthy Kitchen 54,Kolkata,Healthy,3.8,444,2025-07-22
+RKOL055,Kol Pizza Kitchen 55,Kolkata,Pizza,4.2,420,2025-06-18
+RKOL056,Kol Desserts Kitchen 56,Kolkata,Desserts,4.0,189,2023-11-26
+RKOL057,Kol North Indian Kitchen 57,Kolkata,North Indian,4.6,404,2024-10-24
+RKOL058,Kol Street Food Kitchen 58,Kolkata,Street Food,4.1,150,2025-05-08
+RKOL059,Kol Pizza Kitchen 59,Kolkata,Pizza,4.2,432,2025-11-25
+RKOL060,Kol Biryani Kitchen 60,Kolkata,Biryani,4.1,371,2025-10-27
+RKOL061,Kol Pizza Kitchen 61,Kolkata,Pizza,4.3,515,2024-04-01
+RKOL062,Kol Pizza Kitchen 62,Kolkata,Pizza,4.2,450,2024-05-29
+RKOL063,Kol Desserts Kitchen 63,Kolkata,Desserts,3.9,235,2025-02-22
+RKOL064,Kol Biryani Kitchen 64,Kolkata,Biryani,3.9,422,2024-07-29
+RKOL065,Kol Healthy Kitchen 65,Kolkata,Healthy,3.5,396,2025-08-02
+RKOL066,Kol Street Food Kitchen 66,Kolkata,Street Food,4.6,212,2025-02-18
+RKOL067,Kol Chinese Kitchen 67,Kolkata,Chinese,3.6,303,2025-11-23
+RKOL068,Kol Pizza Kitchen 68,Kolkata,Pizza,4.1,539,2025-03-31
+RKOL069,Kol South Indian Kitchen 69,Kolkata,South Indian,4.3,213,2025-04-23
+RKOL070,Kol North Indian Kitchen 70,Kolkata,North Indian,4.7,309,2025-02-25
+RKOL071,Kol North Indian Kitchen 71,Kolkata,North Indian,4.0,343,2024-12-12
+RKOL072,Kol North Indian Kitchen 72,Kolkata,North Indian,3.3,293,2024-09-28
+RKOL073,Kol Pizza Kitchen 73,Kolkata,Pizza,3.9,364,2023-11-23
+RKOL074,Kol Chinese Kitchen 74,Kolkata,Chinese,4.1,276,2025-01-06
+RKOL075,Kol North Indian Kitchen 75,Kolkata,North Indian,4.3,290,2026-01-22
+RKOL076,Kol Pizza Kitchen 76,Kolkata,Pizza,4.2,362,2024-12-19
+RKOL077,Kol Biryani Kitchen 77,Kolkata,Biryani,4.6,465,2024-10-20
+RKOL078,Kol South Indian Kitchen 78,Kolkata,South Indian,4.0,279,2024-11-18
+RKOL079,Kol Chinese Kitchen 79,Kolkata,Chinese,4.1,318,2025-01-22
+RKOL080,Kol South Indian Kitchen 80,Kolkata,South Indian,3.0,274,2025-05-14
+RKOL081,Kol Desserts Kitchen 81,Kolkata,Desserts,4.0,193,2025-03-01
+RKOL082,Kol Healthy Kitchen 82,Kolkata,Healthy,3.8,457,2025-06-13
+RKOL083,Kol Street Food Kitchen 83,Kolkata,Street Food,3.7,154,2024-10-25
+RKOL084,Kol Biryani Kitchen 84,Kolkata,Biryani,3.8,336,2024-04-06
+RKOL085,Kol Healthy Kitchen 85,Kolkata,Healthy,4.3,397,2024-07-16
+RKOL086,Kol Biryani Kitchen 86,Kolkata,Biryani,4.1,474,2024-10-11
+RKOL087,Kol Desserts Kitchen 87,Kolkata,Desserts,4.0,252,2025-12-02
+RKOL088,Kol Chinese Kitchen 88,Kolkata,Chinese,3.8,285,2024-09-15
+RKOL089,Kol Biryani Kitchen 89,Kolkata,Biryani,4.3,496,2024-03-10
+RKOL090,Kol Healthy Kitchen 90,Kolkata,Healthy,3.5,354,2024-07-25
+RKOL091,Kol Biryani Kitchen 91,Kolkata,Biryani,4.3,434,2025-07-11
+RKOL092,Kol Street Food Kitchen 92,Kolkata,Street Food,4.2,149,2024-07-31
+RKOL093,Kol Biryani Kitchen 93,Kolkata,Biryani,4.1,375,2025-12-20
+RKOL094,Kol Healthy Kitchen 94,Kolkata,Healthy,4.2,340,2024-02-20
+RKOL095,Kol Street Food Kitchen 95,Kolkata,Street Food,4.0,154,2024-01-29
+RKOL096,Kol Chinese Kitchen 96,Kolkata,Chinese,4.0,393,2024-12-17
+RKOL097,Kol Biryani Kitchen 97,Kolkata,Biryani,4.6,491,2024-05-08
+RKOL098,Kol North Indian Kitchen 98,Kolkata,North Indian,4.2,430,2026-01-19
+RKOL099,Kol Street Food Kitchen 99,Kolkata,Street Food,3.8,169,2024-12-02
+RKOL100,Kol Pizza Kitchen 100,Kolkata,Pizza,3.7,419,2025-12-09
+RKOL101,Kol Biryani Kitchen 101,Kolkata,Biryani,4.2,446,2024-10-16
+RKOL102,Kol North Indian Kitchen 102,Kolkata,North Indian,4.5,354,2024-08-26
+RKOL103,Kol Street Food Kitchen 103,Kolkata,Street Food,4.5,195,2025-09-18
+RKOL104,Kol Pizza Kitchen 104,Kolkata,Pizza,4.3,483,2025-06-02
+RKOL105,Kol North Indian Kitchen 105,Kolkata,North Indian,3.8,315,2024-11-24
+RKOL106,Kol Chinese Kitchen 106,Kolkata,Chinese,4.3,307,2025-05-03
+RKOL107,Kol Pizza Kitchen 107,Kolkata,Pizza,3.2,371,2024-01-16
+RKOL108,Kol Healthy Kitchen 108,Kolkata,Healthy,3.9,320,2024-10-14
+RKOL109,Kol Pizza Kitchen 109,Kolkata,Pizza,4.0,469,2024-12-07
+RKOL110,Kol Street Food Kitchen 110,Kolkata,Street Food,4.4,199,2025-10-24
+RKOL111,Kol South Indian Kitchen 111,Kolkata,South Indian,3.7,242,2024-09-18
+RKOL112,Kol Pizza Kitchen 112,Kolkata,Pizza,4.7,452,2024-12-11
+RKOL113,Kol Desserts Kitchen 113,Kolkata,Desserts,4.6,229,2025-09-12
+RKOL114,Kol Chinese Kitchen 114,Kolkata,Chinese,3.7,329,2024-08-21
+RKOL115,Kol North Indian Kitchen 115,Kolkata,North Indian,4.1,396,2024-04-21
+RKOL116,Kol Desserts Kitchen 116,Kolkata,Desserts,4.4,186,2025-11-20
+RKOL117,Kol North Indian Kitchen 117,Kolkata,North Indian,3.9,308,2024-06-07
+RKOL118,Kol North Indian Kitchen 118,Kolkata,North Indian,3.3,332,2024-11-04
+RKOL119,Kol Chinese Kitchen 119,Kolkata,Chinese,3.7,386,2024-08-02
+RAHM000,Ahm Chinese Kitchen 0,Ahmedabad,Chinese,3.2,377,2024-06-03
+RAHM001,Ahm Healthy Kitchen 1,Ahmedabad,Healthy,4.1,327,2024-08-24
+RAHM002,Ahm Healthy Kitchen 2,Ahmedabad,Healthy,3.7,429,2025-06-24
+RAHM003,Ahm Healthy Kitchen 3,Ahmedabad,Healthy,4.1,347,2025-03-08
+RAHM004,Ahm Healthy Kitchen 4,Ahmedabad,Healthy,4.9,361,2024-01-30
+RAHM005,Ahm Biryani Kitchen 5,Ahmedabad,Biryani,4.4,414,2024-09-25
+RAHM006,Ahm South Indian Kitchen 6,Ahmedabad,South Indian,4.0,290,2023-12-10
+RAHM007,Ahm North Indian Kitchen 7,Ahmedabad,North Indian,4.5,401,2025-08-09
+RAHM008,Ahm Desserts Kitchen 8,Ahmedabad,Desserts,4.1,201,2025-04-09
+RAHM009,Ahm Pizza Kitchen 9,Ahmedabad,Pizza,3.8,535,2024-05-13
+RAHM010,Ahm North Indian Kitchen 10,Ahmedabad,North Indian,3.7,374,2025-09-24
+RAHM011,Ahm Healthy Kitchen 11,Ahmedabad,Healthy,4.5,371,2025-08-24
+RAHM012,Ahm South Indian Kitchen 12,Ahmedabad,South Indian,3.7,227,2024-11-05
+RAHM013,Ahm North Indian Kitchen 13,Ahmedabad,North Indian,4.1,386,2024-05-02
+RAHM014,Ahm North Indian Kitchen 14,Ahmedabad,North Indian,3.5,290,2024-09-16
+RAHM015,Ahm Street Food Kitchen 15,Ahmedabad,Street Food,3.9,179,2025-06-30
+RAHM016,Ahm South Indian Kitchen 16,Ahmedabad,South Indian,4.2,230,2024-11-12
+RAHM017,Ahm Desserts Kitchen 17,Ahmedabad,Desserts,3.6,249,2023-12-10
+RAHM018,Ahm Biryani Kitchen 18,Ahmedabad,Biryani,3.9,405,2025-10-30
+RAHM019,Ahm North Indian Kitchen 19,Ahmedabad,North Indian,4.2,342,2024-01-16
+RAHM020,Ahm Healthy Kitchen 20,Ahmedabad,Healthy,3.8,358,2024-11-27
+RAHM021,Ahm Chinese Kitchen 21,Ahmedabad,Chinese,4.3,291,2024-01-22
+RAHM022,Ahm North Indian Kitchen 22,Ahmedabad,North Indian,4.5,392,2024-01-02
+RAHM023,Ahm Desserts Kitchen 23,Ahmedabad,Desserts,4.3,231,2024-04-05
+RAHM024,Ahm Desserts Kitchen 24,Ahmedabad,Desserts,3.6,194,2023-12-25
+RAHM025,Ahm Street Food Kitchen 25,Ahmedabad,Street Food,4.1,198,2025-09-29
+RAHM026,Ahm Desserts Kitchen 26,Ahmedabad,Desserts,3.4,252,2026-01-31
+RAHM027,Ahm Desserts Kitchen 27,Ahmedabad,Desserts,4.4,216,2024-04-29
+RAHM028,Ahm Biryani Kitchen 28,Ahmedabad,Biryani,3.6,478,2024-03-18
+RAHM029,Ahm South Indian Kitchen 29,Ahmedabad,South Indian,3.9,262,2025-12-08
+RAHM030,Ahm Biryani Kitchen 30,Ahmedabad,Biryani,3.8,465,2024-07-22
+RAHM031,Ahm Street Food Kitchen 31,Ahmedabad,Street Food,4.2,208,2024-10-05
+RAHM032,Ahm North Indian Kitchen 32,Ahmedabad,North Indian,4.4,423,2025-02-15
+RAHM033,Ahm Pizza Kitchen 33,Ahmedabad,Pizza,4.0,371,2026-01-01
+RAHM034,Ahm South Indian Kitchen 34,Ahmedabad,South Indian,4.1,268,2025-07-19
+RAHM035,Ahm Pizza Kitchen 35,Ahmedabad,Pizza,4.3,382,2024-10-20
+RAHM036,Ahm Healthy Kitchen 36,Ahmedabad,Healthy,3.4,467,2025-05-17
+RAHM037,Ahm North Indian Kitchen 37,Ahmedabad,North Indian,4.1,299,2024-12-27
+RAHM038,Ahm Healthy Kitchen 38,Ahmedabad,Healthy,4.5,347,2025-07-05
+RAHM039,Ahm Street Food Kitchen 39,Ahmedabad,Street Food,3.7,212,2025-08-05
+RAHM040,Ahm South Indian Kitchen 40,Ahmedabad,South Indian,4.4,218,2025-08-31
+RAHM041,Ahm Desserts Kitchen 41,Ahmedabad,Desserts,3.4,212,2024-07-18
+RAHM042,Ahm South Indian Kitchen 42,Ahmedabad,South Indian,4.2,234,2025-10-26
+RAHM043,Ahm Street Food Kitchen 43,Ahmedabad,Street Food,3.1,206,2025-09-10
+RAHM044,Ahm Desserts Kitchen 44,Ahmedabad,Desserts,4.1,232,2024-06-06
+RAHM045,Ahm Desserts Kitchen 45,Ahmedabad,Desserts,3.4,256,2024-06-20
+RAHM046,Ahm Desserts Kitchen 46,Ahmedabad,Desserts,4.2,256,2024-12-04
+RAHM047,Ahm South Indian Kitchen 47,Ahmedabad,South Indian,3.5,268,2025-12-27
+RAHM048,Ahm Pizza Kitchen 48,Ahmedabad,Pizza,3.7,403,2024-04-30
+RAHM049,Ahm Healthy Kitchen 49,Ahmedabad,Healthy,3.8,394,2024-02-29
+RAHM050,Ahm Desserts Kitchen 50,Ahmedabad,Desserts,3.6,204,2024-11-20
+RAHM051,Ahm Chinese Kitchen 51,Ahmedabad,Chinese,3.9,310,2024-05-09
+RAHM052,Ahm Chinese Kitchen 52,Ahmedabad,Chinese,3.9,305,2025-05-25
+RAHM053,Ahm South Indian Kitchen 53,Ahmedabad,South Indian,4.3,204,2024-12-18
+RAHM054,Ahm North Indian Kitchen 54,Ahmedabad,North Indian,4.3,317,2024-09-12
+RAHM055,Ahm Healthy Kitchen 55,Ahmedabad,Healthy,3.8,351,2023-10-27
+RAHM056,Ahm Street Food Kitchen 56,Ahmedabad,Street Food,3.7,196,2024-09-05
+RAHM057,Ahm Healthy Kitchen 57,Ahmedabad,Healthy,4.0,397,2025-02-07
+RAHM058,Ahm Healthy Kitchen 58,Ahmedabad,Healthy,4.2,348,2024-11-15
+RAHM059,Ahm South Indian Kitchen 59,Ahmedabad,South Indian,4.1,205,2025-07-22
+RAHM060,Ahm Biryani Kitchen 60,Ahmedabad,Biryani,3.3,473,2024-09-11
+RAHM061,Ahm Biryani Kitchen 61,Ahmedabad,Biryani,4.1,366,2025-05-05
+RAHM062,Ahm North Indian Kitchen 62,Ahmedabad,North Indian,3.7,430,2024-11-18
+RAHM063,Ahm Pizza Kitchen 63,Ahmedabad,Pizza,4.0,448,2025-03-17
+RAHM064,Ahm Pizza Kitchen 64,Ahmedabad,Pizza,4.2,443,2024-11-22
+RAHM065,Ahm Street Food Kitchen 65,Ahmedabad,Street Food,3.8,191,2024-09-10
+RAHM066,Ahm North Indian Kitchen 66,Ahmedabad,North Indian,4.3,313,2025-10-12
+RAHM067,Ahm Biryani Kitchen 67,Ahmedabad,Biryani,4.8,379,2024-02-12
+RAHM068,Ahm South Indian Kitchen 68,Ahmedabad,South Indian,3.9,293,2024-10-04
+RAHM069,Ahm North Indian Kitchen 69,Ahmedabad,North Indian,4.1,357,2025-11-16
+RAHM070,Ahm Biryani Kitchen 70,Ahmedabad,Biryani,4.2,369,2026-02-02
+RAHM071,Ahm North Indian Kitchen 71,Ahmedabad,North Indian,3.7,397,2026-01-25
+RAHM072,Ahm Healthy Kitchen 72,Ahmedabad,Healthy,4.2,402,2024-07-25
+RAHM073,Ahm Chinese Kitchen 73,Ahmedabad,Chinese,4.4,378,2025-08-18
+RAHM074,Ahm Pizza Kitchen 74,Ahmedabad,Pizza,3.7,524,2024-01-14
+RAHM075,Ahm Desserts Kitchen 75,Ahmedabad,Desserts,3.5,237,2024-04-29
+RAHM076,Ahm Chinese Kitchen 76,Ahmedabad,Chinese,4.3,326,2026-02-01
+RAHM077,Ahm Street Food Kitchen 77,Ahmedabad,Street Food,4.2,169,2025-10-05
+RAHM078,Ahm Street Food Kitchen 78,Ahmedabad,Street Food,4.1,179,2025-08-05
+RAHM079,Ahm North Indian Kitchen 79,Ahmedabad,North Indian,3.4,299,2024-02-16
+RAHM080,Ahm Pizza Kitchen 80,Ahmedabad,Pizza,4.8,469,2025-04-05
+RAHM081,Ahm Street Food Kitchen 81,Ahmedabad,Street Food,4.2,184,2025-02-26
+RAHM082,Ahm Biryani Kitchen 82,Ahmedabad,Biryani,4.0,336,2024-10-10
+RAHM083,Ahm Biryani Kitchen 83,Ahmedabad,Biryani,4.0,392,2024-03-30
+RAHM084,Ahm Healthy Kitchen 84,Ahmedabad,Healthy,4.5,315,2025-08-24
+RAHM085,Ahm Street Food Kitchen 85,Ahmedabad,Street Food,4.3,174,2024-12-13
+RAHM086,Ahm Chinese Kitchen 86,Ahmedabad,Chinese,3.8,388,2025-03-24
+RAHM087,Ahm Pizza Kitchen 87,Ahmedabad,Pizza,3.5,461,2025-10-30
+RAHM088,Ahm Chinese Kitchen 88,Ahmedabad,Chinese,3.4,387,2024-11-03
+RAHM089,Ahm Street Food Kitchen 89,Ahmedabad,Street Food,4.1,149,2025-02-19
+RAHM090,Ahm Chinese Kitchen 90,Ahmedabad,Chinese,4.2,363,2024-07-12
+RAHM091,Ahm Street Food Kitchen 91,Ahmedabad,Street Food,4.6,196,2025-12-19
+RAHM092,Ahm Biryani Kitchen 92,Ahmedabad,Biryani,4.3,410,2024-04-10
+RAHM093,Ahm Biryani Kitchen 93,Ahmedabad,Biryani,4.3,342,2024-11-20
+RAHM094,Ahm Chinese Kitchen 94,Ahmedabad,Chinese,3.9,344,2025-04-10
+RAHM095,Ahm Desserts Kitchen 95,Ahmedabad,Desserts,3.9,199,2024-12-02
+RAHM096,Ahm Chinese Kitchen 96,Ahmedabad,Chinese,3.6,293,2025-02-11
+RAHM097,Ahm Pizza Kitchen 97,Ahmedabad,Pizza,4.7,532,2025-07-23
+RAHM098,Ahm Healthy Kitchen 98,Ahmedabad,Healthy,3.7,332,2026-01-11
+RAHM099,Ahm Desserts Kitchen 99,Ahmedabad,Desserts,4.2,178,2025-01-28
+RAHM100,Ahm Healthy Kitchen 100,Ahmedabad,Healthy,3.7,340,2025-11-19
+RAHM101,Ahm Biryani Kitchen 101,Ahmedabad,Biryani,4.0,377,2025-05-28
+RAHM102,Ahm Pizza Kitchen 102,Ahmedabad,Pizza,3.9,536,2026-01-09
+RAHM103,Ahm Biryani Kitchen 103,Ahmedabad,Biryani,4.5,422,2024-05-14
+RAHM104,Ahm Healthy Kitchen 104,Ahmedabad,Healthy,3.6,424,2023-11-14
+RAHM105,Ahm North Indian Kitchen 105,Ahmedabad,North Indian,3.9,343,2025-04-08
+RAHM106,Ahm Chinese Kitchen 106,Ahmedabad,Chinese,4.1,334,2024-10-27
+RAHM107,Ahm Pizza Kitchen 107,Ahmedabad,Pizza,4.1,414,2024-01-21
+RAHM108,Ahm South Indian Kitchen 108,Ahmedabad,South Indian,4.5,248,2024-11-04
+RAHM109,Ahm North Indian Kitchen 109,Ahmedabad,North Indian,4.5,430,2025-05-06
+RAHM110,Ahm Healthy Kitchen 110,Ahmedabad,Healthy,3.5,430,2025-09-20
+RAHM111,Ahm Healthy Kitchen 111,Ahmedabad,Healthy,4.0,350,2025-01-15
+RAHM112,Ahm Street Food Kitchen 112,Ahmedabad,Street Food,3.5,169,2024-09-08
+RAHM113,Ahm Pizza Kitchen 113,Ahmedabad,Pizza,3.7,367,2025-11-29
+RAHM114,Ahm Desserts Kitchen 114,Ahmedabad,Desserts,4.5,246,2025-08-19
+RAHM115,Ahm Desserts Kitchen 115,Ahmedabad,Desserts,4.3,250,2025-03-23
+RAHM116,Ahm Desserts Kitchen 116,Ahmedabad,Desserts,4.2,241,2024-05-07
+RAHM117,Ahm Healthy Kitchen 117,Ahmedabad,Healthy,3.3,416,2025-01-25
+RAHM118,Ahm Desserts Kitchen 118,Ahmedabad,Desserts,3.8,182,2025-05-29
+RAHM119,Ahm Desserts Kitchen 119,Ahmedabad,Desserts,3.8,239,2025-04-07
+RJAI000,Jai Desserts Kitchen 0,Jaipur,Desserts,4.6,204,2025-01-22
+RJAI001,Jai Healthy Kitchen 1,Jaipur,Healthy,3.9,404,2025-09-28
+RJAI002,Jai Biryani Kitchen 2,Jaipur,Biryani,4.8,383,2024-08-19
+RJAI003,Jai Desserts Kitchen 3,Jaipur,Desserts,4.3,215,2025-09-23
+RJAI004,Jai Pizza Kitchen 4,Jaipur,Pizza,4.2,422,2024-10-31
+RJAI005,Jai South Indian Kitchen 5,Jaipur,South Indian,4.0,276,2024-08-12
+RJAI006,Jai Biryani Kitchen 6,Jaipur,Biryani,4.8,450,2024-08-09
+RJAI007,Jai Desserts Kitchen 7,Jaipur,Desserts,4.2,236,2025-06-27
+RJAI008,Jai Desserts Kitchen 8,Jaipur,Desserts,4.1,228,2025-07-15
+RJAI009,Jai South Indian Kitchen 9,Jaipur,South Indian,3.5,272,2025-11-03
+RJAI010,Jai North Indian Kitchen 10,Jaipur,North Indian,3.4,327,2026-02-04
+RJAI011,Jai Chinese Kitchen 11,Jaipur,Chinese,4.2,366,2024-05-25
+RJAI012,Jai Street Food Kitchen 12,Jaipur,Street Food,4.1,171,2024-12-26
+RJAI013,Jai Desserts Kitchen 13,Jaipur,Desserts,3.8,195,2025-12-29
+RJAI014,Jai Pizza Kitchen 14,Jaipur,Pizza,4.2,516,2025-08-24
+RJAI015,Jai Biryani Kitchen 15,Jaipur,Biryani,3.9,457,2024-09-03
+RJAI016,Jai Chinese Kitchen 16,Jaipur,Chinese,3.9,295,2024-12-30
+RJAI017,Jai Desserts Kitchen 17,Jaipur,Desserts,3.9,262,2024-12-21
+RJAI018,Jai North Indian Kitchen 18,Jaipur,North Indian,3.9,401,2023-11-13
+RJAI019,Jai Street Food Kitchen 19,Jaipur,Street Food,4.1,162,2023-12-14
+RJAI020,Jai Chinese Kitchen 20,Jaipur,Chinese,3.5,308,2024-12-17
+RJAI021,Jai Chinese Kitchen 21,Jaipur,Chinese,3.9,363,2024-06-22
+RJAI022,Jai Chinese Kitchen 22,Jaipur,Chinese,4.5,341,2024-12-15
+RJAI023,Jai South Indian Kitchen 23,Jaipur,South Indian,3.6,201,2025-05-09
+RJAI024,Jai Desserts Kitchen 24,Jaipur,Desserts,3.9,181,2025-08-13
+RJAI025,Jai Pizza Kitchen 25,Jaipur,Pizza,3.9,443,2024-12-12
+RJAI026,Jai North Indian Kitchen 26,Jaipur,North Indian,3.9,317,2025-05-19
+RJAI027,Jai Pizza Kitchen 27,Jaipur,Pizza,3.7,469,2024-12-30
+RJAI028,Jai Pizza Kitchen 28,Jaipur,Pizza,4.7,451,2025-06-14
+RJAI029,Jai Street Food Kitchen 29,Jaipur,Street Food,4.3,145,2025-05-31
+RJAI030,Jai Chinese Kitchen 30,Jaipur,Chinese,4.0,326,2025-10-24
+RJAI031,Jai Pizza Kitchen 31,Jaipur,Pizza,3.6,515,2023-11-13
+RJAI032,Jai Pizza Kitchen 32,Jaipur,Pizza,4.6,417,2024-02-08
+RJAI033,Jai Street Food Kitchen 33,Jaipur,Street Food,3.6,158,2025-08-24
+RJAI034,Jai Chinese Kitchen 34,Jaipur,Chinese,4.0,320,2026-01-06
+RJAI035,Jai South Indian Kitchen 35,Jaipur,South Indian,4.3,298,2024-10-14
+RJAI036,Jai Street Food Kitchen 36,Jaipur,Street Food,4.1,157,2024-12-03
+RJAI037,Jai Biryani Kitchen 37,Jaipur,Biryani,4.0,438,2024-09-08
+RJAI038,Jai South Indian Kitchen 38,Jaipur,South Indian,3.8,208,2025-12-02
+RJAI039,Jai Desserts Kitchen 39,Jaipur,Desserts,3.9,185,2024-02-28
+RJAI040,Jai Chinese Kitchen 40,Jaipur,Chinese,4.8,342,2025-05-22
+RJAI041,Jai Street Food Kitchen 41,Jaipur,Street Food,4.2,206,2024-05-06
+RJAI042,Jai Chinese Kitchen 42,Jaipur,Chinese,4.2,385,2025-01-30
+RJAI043,Jai South Indian Kitchen 43,Jaipur,South Indian,3.9,283,2024-10-24
+RJAI044,Jai Biryani Kitchen 44,Jaipur,Biryani,4.2,407,2025-08-10
+RJAI045,Jai Street Food Kitchen 45,Jaipur,Street Food,3.7,155,2024-05-03
+RJAI046,Jai Healthy Kitchen 46,Jaipur,Healthy,3.8,358,2025-01-02
+RJAI047,Jai Pizza Kitchen 47,Jaipur,Pizza,3.7,473,2024-12-13
+RJAI048,Jai Chinese Kitchen 48,Jaipur,Chinese,4.2,288,2025-06-19
+RJAI049,Jai Biryani Kitchen 49,Jaipur,Biryani,4.1,347,2024-12-10
+RJAI050,Jai South Indian Kitchen 50,Jaipur,South Indian,4.0,216,2024-11-26
+RJAI051,Jai Pizza Kitchen 51,Jaipur,Pizza,4.6,465,2024-11-07
+RJAI052,Jai Chinese Kitchen 52,Jaipur,Chinese,3.6,271,2024-03-14
+RJAI053,Jai Biryani Kitchen 53,Jaipur,Biryani,3.9,399,2025-10-01
+RJAI054,Jai Healthy Kitchen 54,Jaipur,Healthy,4.0,454,2024-02-29
+RJAI055,Jai Pizza Kitchen 55,Jaipur,Pizza,3.9,450,2023-12-31
+RJAI056,Jai Desserts Kitchen 56,Jaipur,Desserts,3.7,179,2024-08-14
+RJAI057,Jai Chinese Kitchen 57,Jaipur,Chinese,3.7,342,2024-02-05
+RJAI058,Jai Street Food Kitchen 58,Jaipur,Street Food,4.1,186,2025-08-17
+RJAI059,Jai Biryani Kitchen 59,Jaipur,Biryani,4.3,338,2025-10-17
+RJAI060,Jai Desserts Kitchen 60,Jaipur,Desserts,3.5,197,2024-02-11
+RJAI061,Jai Pizza Kitchen 61,Jaipur,Pizza,4.2,431,2024-01-12
+RJAI062,Jai Desserts Kitchen 62,Jaipur,Desserts,3.5,231,2024-09-07
+RJAI063,Jai Desserts Kitchen 63,Jaipur,Desserts,4.1,239,2024-10-15
+RJAI064,Jai Healthy Kitchen 64,Jaipur,Healthy,4.2,435,2024-08-22
+RJAI065,Jai South Indian Kitchen 65,Jaipur,South Indian,3.7,266,2025-09-16
+RJAI066,Jai Pizza Kitchen 66,Jaipur,Pizza,4.6,493,2024-12-06
+RJAI067,Jai Healthy Kitchen 67,Jaipur,Healthy,3.9,396,2023-12-10
+RJAI068,Jai Desserts Kitchen 68,Jaipur,Desserts,4.0,210,2024-07-11
+RJAI069,Jai Chinese Kitchen 69,Jaipur,Chinese,4.0,343,2025-08-16
+RJAI070,Jai South Indian Kitchen 70,Jaipur,South Indian,4.0,284,2026-01-10
+RJAI071,Jai South Indian Kitchen 71,Jaipur,South Indian,4.0,260,2024-02-15
+RJAI072,Jai South Indian Kitchen 72,Jaipur,South Indian,3.5,268,2023-12-17
+RJAI073,Jai Chinese Kitchen 73,Jaipur,Chinese,4.0,286,2024-04-08
+RJAI074,Jai Chinese Kitchen 74,Jaipur,Chinese,4.0,372,2024-11-30
+RJAI075,Jai North Indian Kitchen 75,Jaipur,North Indian,4.0,358,2024-09-07
+RJAI076,Jai Pizza Kitchen 76,Jaipur,Pizza,3.1,390,2024-02-17
+RJAI077,Jai Desserts Kitchen 77,Jaipur,Desserts,3.8,217,2025-09-02
+RJAI078,Jai Street Food Kitchen 78,Jaipur,Street Food,3.6,173,2023-11-20
+RJAI079,Jai Biryani Kitchen 79,Jaipur,Biryani,3.8,338,2024-12-27
+RJAI080,Jai Pizza Kitchen 80,Jaipur,Pizza,4.5,473,2025-02-05
+RJAI081,Jai Street Food Kitchen 81,Jaipur,Street Food,4.7,191,2024-04-09
+RJAI082,Jai South Indian Kitchen 82,Jaipur,South Indian,3.5,218,2024-03-27
+RJAI083,Jai South Indian Kitchen 83,Jaipur,South Indian,3.9,245,2024-05-22
+RJAI084,Jai Desserts Kitchen 84,Jaipur,Desserts,4.3,253,2025-03-11
+RJAI085,Jai Pizza Kitchen 85,Jaipur,Pizza,4.4,407,2024-11-12
+RJAI086,Jai Chinese Kitchen 86,Jaipur,Chinese,4.3,279,2024-08-25
+RJAI087,Jai Healthy Kitchen 87,Jaipur,Healthy,4.8,445,2025-10-05
+RJAI088,Jai Chinese Kitchen 88,Jaipur,Chinese,3.9,395,2025-10-02
+RJAI089,Jai Desserts Kitchen 89,Jaipur,Desserts,4.5,254,2024-03-06
+RJAI090,Jai Healthy Kitchen 90,Jaipur,Healthy,4.2,334,2025-10-28
+RJAI091,Jai South Indian Kitchen 91,Jaipur,South Indian,4.3,241,2025-04-28
+RJAI092,Jai Chinese Kitchen 92,Jaipur,Chinese,4.0,308,2025-07-20
+RJAI093,Jai Healthy Kitchen 93,Jaipur,Healthy,4.1,459,2024-03-12
+RJAI094,Jai Biryani Kitchen 94,Jaipur,Biryani,3.5,446,2024-02-23
+RJAI095,Jai Chinese Kitchen 95,Jaipur,Chinese,4.1,274,2026-01-17
+RJAI096,Jai Biryani Kitchen 96,Jaipur,Biryani,4.0,356,2025-10-29
+RJAI097,Jai Pizza Kitchen 97,Jaipur,Pizza,4.6,409,2026-01-08
+RJAI098,Jai Healthy Kitchen 98,Jaipur,Healthy,4.9,370,2025-11-24
+RJAI099,Jai Healthy Kitchen 99,Jaipur,Healthy,3.9,397,2024-03-16
+RJAI100,Jai Street Food Kitchen 100,Jaipur,Street Food,3.5,169,2023-11-30
+RJAI101,Jai Pizza Kitchen 101,Jaipur,Pizza,4.4,481,2025-08-16
+RJAI102,Jai Desserts Kitchen 102,Jaipur,Desserts,4.0,258,2024-10-18
+RJAI103,Jai Biryani Kitchen 103,Jaipur,Biryani,4.1,488,2024-06-07
+RJAI104,Jai Biryani Kitchen 104,Jaipur,Biryani,4.5,487,2025-01-12
+RJAI105,Jai North Indian Kitchen 105,Jaipur,North Indian,3.6,347,2025-01-28
+RJAI106,Jai North Indian Kitchen 106,Jaipur,North Indian,4.4,424,2025-05-31
+RJAI107,Jai Desserts Kitchen 107,Jaipur,Desserts,4.2,251,2025-04-08
+RJAI108,Jai Chinese Kitchen 108,Jaipur,Chinese,4.0,278,2024-01-06
+RJAI109,Jai North Indian Kitchen 109,Jaipur,North Indian,4.0,378,2025-04-22
+RJAI110,Jai Pizza Kitchen 110,Jaipur,Pizza,3.5,497,2025-12-16
+RJAI111,Jai Desserts Kitchen 111,Jaipur,Desserts,3.8,243,2024-08-21
+RJAI112,Jai Pizza Kitchen 112,Jaipur,Pizza,4.0,399,2024-03-18
+RJAI113,Jai North Indian Kitchen 113,Jaipur,North Indian,4.4,333,2025-12-12
+RJAI114,Jai Healthy Kitchen 114,Jaipur,Healthy,3.7,360,2024-12-31
+RJAI115,Jai Desserts Kitchen 115,Jaipur,Desserts,3.5,215,2023-12-18
+RJAI116,Jai Healthy Kitchen 116,Jaipur,Healthy,4.2,387,2023-12-27
+RJAI117,Jai North Indian Kitchen 117,Jaipur,North Indian,3.6,405,2025-05-29
+RJAI118,Jai Biryani Kitchen 118,Jaipur,Biryani,4.0,472,2025-09-12
+RJAI119,Jai North Indian Kitchen 119,Jaipur,North Indian,3.6,382,2024-05-31
